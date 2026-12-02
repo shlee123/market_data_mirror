@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T00:38:40.981913Z",
+  "generated_at": "2026-12-02T06:01:16.347743Z",
   "market": "US",
   "indices": {
     "sp500": {
@@ -16,11 +16,11 @@
         "change_percent": 0.8097
       },
       "volume": {
-        "current": 3385996000,
+        "current": 5674420000,
         "previous": 6776830000,
-        "change_percent": -50.0357,
-        "average_20d": 5410684300.0,
-        "vs_average_20d_percent": -37.4202
+        "change_percent": -16.2673,
+        "average_20d": 5525105500.0,
+        "vs_average_20d_percent": 2.7025
       },
       "moving_average": {
         "sma20": 7383.344,
@@ -62,7 +62,7 @@
       "summary": {
         "daily_trend": "up",
         "versus_sma50": "below",
-        "volume_signal": "low volume"
+        "volume_signal": "normal volume"
       },
       "source": "yfinance / Yahoo Finance",
       "calculation": "SMA uses daily Close with auto_adjust=False; 52-week range uses daily High/Low."
@@ -75,23 +75,23 @@
       "asof": "2026-12-01",
       "previous_date": "2026-11-30",
       "price": {
-        "close": 24800.0469,
+        "close": 24800.0508,
         "previous_close": 24479.2109,
-        "change": 320.8359,
-        "change_percent": 1.3106
+        "change": 320.8398,
+        "change_percent": 1.3107
       },
       "volume": {
-        "current": 8401369000,
+        "current": 9503560000,
         "previous": 11946120000,
-        "change_percent": -29.6728,
-        "average_20d": 9866452450.0,
-        "vs_average_20d_percent": -14.8491
+        "change_percent": -20.4465,
+        "average_20d": 9921562000.0,
+        "vs_average_20d_percent": -4.2131
       },
       "moving_average": {
-        "sma20": 24543.6559,
-        "sma50": 25845.6063,
-        "sma100": 25966.9955,
-        "sma200": 25193.6395
+        "sma20": 24543.6561,
+        "sma50": 25845.6064,
+        "sma100": 25966.9956,
+        "sma200": 25193.6396
       },
       "distance_to_moving_average_percent": {
         "sma20": 1.0446,
@@ -103,7 +103,7 @@
         "high": 27722.75,
         "low": 20690.25,
         "distance_from_high_percent": -10.5426,
-        "distance_from_low_percent": 19.8634
+        "distance_from_low_percent": 19.8635
       },
       "data_quality": {
         "history_days": 251,
@@ -146,11 +146,11 @@
         "change_percent": 0.2196
       },
       "volume": {
-        "current": 606396990,
+        "current": 606390000,
         "previous": 827380000,
-        "change_percent": -26.7088,
-        "average_20d": 734348349.5,
-        "vs_average_20d_percent": -17.4238
+        "change_percent": -26.7096,
+        "average_20d": 734348000.0,
+        "vs_average_20d_percent": -17.4247
       },
       "moving_average": {
         "sma20": 51092.2754,
@@ -213,11 +213,11 @@
         "change_percent": 4.763
       },
       "volume": {
-        "current": 5216170,
+        "current": 5207000,
         "previous": 5342100,
-        "change_percent": -2.3573,
-        "average_20d": 6337098.5,
-        "vs_average_20d_percent": -17.6884
+        "change_percent": -2.529,
+        "average_20d": 6336640.0,
+        "vs_average_20d_percent": -17.8271
       },
       "moving_average": {
         "sma20": 179.4875,
@@ -278,11 +278,11 @@
         "change_percent": 4.4974
       },
       "volume": {
-        "current": 136809390,
+        "current": 136164200,
         "previous": 144638500,
-        "change_percent": -5.4129,
-        "average_20d": 120131489.5,
-        "vs_average_20d_percent": 13.883
+        "change_percent": -5.859,
+        "average_20d": 120099230.0,
+        "vs_average_20d_percent": 13.3764
       },
       "moving_average": {
         "sma20": 101.1897,
@@ -343,11 +343,11 @@
         "change_percent": 6.0305
       },
       "volume": {
-        "current": 52959497,
+        "current": 52612000,
         "previous": 34094400,
-        "change_percent": 55.332,
-        "average_20d": 33185554.85,
-        "vs_average_20d_percent": 59.586
+        "change_percent": 54.3127,
+        "average_20d": 33168180.0,
+        "vs_average_20d_percent": 58.6219
       },
       "moving_average": {
         "sma20": 147.6145,
@@ -408,11 +408,11 @@
         "change_percent": 5.9554
       },
       "volume": {
-        "current": 36746068,
+        "current": 36581500,
         "previous": 41741800,
-        "change_percent": -11.9682,
-        "average_20d": 38164183.4,
-        "vs_average_20d_percent": -3.7158
+        "change_percent": -12.3624,
+        "average_20d": 38155955.0,
+        "vs_average_20d_percent": -4.1264
       },
       "moving_average": {
         "sma20": 713.621,
@@ -473,11 +473,11 @@
         "change_percent": 2.7008
       },
       "volume": {
-        "current": 232233063,
+        "current": 231589900,
         "previous": 282858200,
-        "change_percent": -17.8977,
-        "average_20d": 367761253.15,
-        "vs_average_20d_percent": -36.8522
+        "change_percent": -18.1251,
+        "average_20d": 367729095.0,
+        "vs_average_20d_percent": -37.0216
       },
       "moving_average": {
         "sma20": 164.445,
@@ -538,11 +538,11 @@
         "change_percent": 5.4147
       },
       "volume": {
-        "current": 26353693,
+        "current": 26325400,
         "previous": 35686800,
-        "change_percent": -26.1528,
-        "average_20d": 32649574.65,
-        "vs_average_20d_percent": -19.2832
+        "change_percent": -26.2321,
+        "average_20d": 32648160.0,
+        "vs_average_20d_percent": -19.3664
       },
       "moving_average": {
         "sma20": 326.249,
@@ -603,11 +603,11 @@
         "change_percent": 3.5822
       },
       "volume": {
-        "current": 1445689,
+        "current": 1448700,
         "previous": 1625400,
-        "change_percent": -11.0564,
-        "average_20d": 2123509.45,
-        "vs_average_20d_percent": -31.9198
+        "change_percent": -10.8712,
+        "average_20d": 2123660.0,
+        "vs_average_20d_percent": -31.7829
       },
       "moving_average": {
         "sma20": 19.5705,
@@ -668,11 +668,11 @@
         "change_percent": 3.7921
       },
       "volume": {
-        "current": 3193545,
+        "current": 3191900,
         "previous": 4093600,
-        "change_percent": -21.9869,
-        "average_20d": 3985782.25,
-        "vs_average_20d_percent": -19.8766
+        "change_percent": -22.0271,
+        "average_20d": 3985700.0,
+        "vs_average_20d_percent": -19.9162
       },
       "moving_average": {
         "sma20": 34.5335,
@@ -733,11 +733,11 @@
         "change_percent": 4.0874
       },
       "volume": {
-        "current": 11961197,
+        "current": 11929900,
         "previous": 12071800,
-        "change_percent": -0.9162,
-        "average_20d": 14970414.85,
-        "vs_average_20d_percent": -20.1011
+        "change_percent": -1.1755,
+        "average_20d": 14968850.0,
+        "vs_average_20d_percent": -20.3018
       },
       "moving_average": {
         "sma20": 46.187,
@@ -798,11 +798,11 @@
         "change_percent": 9.5697
       },
       "volume": {
-        "current": 9871606,
+        "current": 9964000,
         "previous": 12961900,
-        "change_percent": -23.8414,
-        "average_20d": 10774240.3,
-        "vs_average_20d_percent": -8.3777
+        "change_percent": -23.1286,
+        "average_20d": 10778860.0,
+        "vs_average_20d_percent": -7.5598
       },
       "moving_average": {
         "sma20": 212.978,
@@ -863,11 +863,11 @@
         "change_percent": 8.3968
       },
       "volume": {
-        "current": 29721186,
+        "current": 29646200,
         "previous": 28664100,
-        "change_percent": 3.6878,
-        "average_20d": 46714354.3,
-        "vs_average_20d_percent": -36.3768
+        "change_percent": 3.4262,
+        "average_20d": 46710605.0,
+        "vs_average_20d_percent": -36.5322
       },
       "moving_average": {
         "sma20": 478.118,
@@ -928,11 +928,11 @@
         "change_percent": 5.6419
       },
       "volume": {
-        "current": 102920274,
+        "current": 102793400,
         "previous": 126190800,
-        "change_percent": -18.4407,
-        "average_20d": 135760933.7,
-        "vs_average_20d_percent": -24.1901
+        "change_percent": -18.5413,
+        "average_20d": 135754590.0,
+        "vs_average_20d_percent": -24.28
       },
       "moving_average": {
         "sma20": 57.4295,
@@ -993,11 +993,11 @@
         "change_percent": -0.9094
       },
       "volume": {
-        "current": 32305139,
+        "current": 32293300,
         "previous": 47577400,
-        "change_percent": -32.0998,
-        "average_20d": 38592131.95,
-        "vs_average_20d_percent": -16.2909
+        "change_percent": -32.1247,
+        "average_20d": 38591540.0,
+        "vs_average_20d_percent": -16.3203
       },
       "moving_average": {
         "sma20": 61.536,
