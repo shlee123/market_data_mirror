@@ -3,38 +3,38 @@
   "name": "Intel",
   "currency": "USD",
   "exchange": "NMS",
-  "asof": "2026-12-03",
-  "previous_date": "2026-12-02",
+  "asof": "2026-12-04",
+  "previous_date": "2026-12-03",
   "price": {
-    "close": 63.06,
-    "previous_close": 60.5,
-    "change": 2.56,
-    "change_percent": 4.2314
+    "close": 58.51,
+    "previous_close": 63.06,
+    "change": -4.55,
+    "change_percent": -7.2154
   },
   "volume": {
-    "current": 100819300,
-    "previous": 92942800,
-    "change_percent": 8.4746,
-    "average_20d": 128542575.0,
-    "vs_average_20d_percent": -21.5674
+    "current": 109880400,
+    "previous": 101198600,
+    "change_percent": 8.579,
+    "average_20d": 120541010.0,
+    "vs_average_20d_percent": -8.844
   },
   "moving_average": {
-    "sma20": 57.6665,
-    "sma50": 82.0364,
-    "sma100": 90.0402,
-    "sma200": 88.0062
+    "sma20": 57.9795,
+    "sma50": 80.6588,
+    "sma100": 89.5954,
+    "sma200": 88.0757
   },
   "distance_to_moving_average_percent": {
-    "sma20": 9.3529,
-    "sma50": -23.1317,
-    "sma100": -29.9646,
-    "sma200": -28.346
+    "sma20": 0.915,
+    "sma50": -27.4599,
+    "sma100": -34.6953,
+    "sma200": -33.5685
   },
   "range_52week": {
     "high": 142.35,
     "low": 34.95,
-    "distance_from_high_percent": -55.7007,
-    "distance_from_low_percent": 80.4292
+    "distance_from_high_percent": -58.8971,
+    "distance_from_low_percent": 67.4106
   },
   "data_quality": {
     "history_days": 251,
@@ -56,9 +56,9 @@
     ]
   },
   "summary": {
-    "daily_trend": "up",
+    "daily_trend": "down",
     "versus_sma50": "below",
-    "volume_signal": "low volume"
+    "volume_signal": "normal volume"
   },
   "source": "yfinance / Yahoo Finance",
   "calculation": "SMA uses daily Close with auto_adjust=False; 52-week range uses daily High/Low."
