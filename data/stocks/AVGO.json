@@ -3,38 +3,38 @@
   "name": "Broadcom",
   "currency": "USD",
   "exchange": "NMS",
-  "asof": "2026-12-04",
-  "previous_date": "2026-12-03",
+  "asof": "2026-12-07",
+  "previous_date": "2026-12-04",
   "price": {
-    "close": 317.18,
-    "previous_close": 344.08,
-    "change": -26.9,
-    "change_percent": -7.8179
+    "close": 309.6,
+    "previous_close": 317.18,
+    "change": -7.58,
+    "change_percent": -2.3898
   },
   "volume": {
-    "current": 28200900,
-    "previous": 16564700,
-    "change_percent": 70.247,
-    "average_20d": 31024115.0,
-    "vs_average_20d_percent": -9.1001
+    "current": 9536170,
+    "previous": 28200900,
+    "change_percent": -66.1849,
+    "average_20d": 29878798.5,
+    "vs_average_20d_percent": -68.0838
   },
   "moving_average": {
-    "sma20": 328.873,
-    "sma50": 337.4046,
-    "sma100": 357.2313,
-    "sma200": 367.2135
+    "sma20": 329.6685,
+    "sma50": 336.5404,
+    "sma100": 356.5828,
+    "sma200": 367.0983
   },
   "distance_to_moving_average_percent": {
-    "sma20": -3.5555,
-    "sma50": -5.9942,
-    "sma100": -11.2116,
-    "sma200": -13.6252
+    "sma20": -6.0875,
+    "sma50": -8.0051,
+    "sma100": -13.1758,
+    "sma200": -15.6629
   },
   "range_52week": {
     "high": 495.0,
     "low": 278.0,
-    "distance_from_high_percent": -35.9232,
-    "distance_from_low_percent": 14.0935
+    "distance_from_high_percent": -37.4545,
+    "distance_from_low_percent": 11.3669
   },
   "data_quality": {
     "history_days": 251,
@@ -58,7 +58,7 @@
   "summary": {
     "daily_trend": "down",
     "versus_sma50": "below",
-    "volume_signal": "normal volume"
+    "volume_signal": "low volume"
   },
   "source": "yfinance / Yahoo Finance",
   "calculation": "SMA uses daily Close with auto_adjust=False; 52-week range uses daily High/Low."
