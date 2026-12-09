@@ -3,41 +3,41 @@
   "name": "Micron Technology",
   "currency": "USD",
   "exchange": "NMS",
-  "asof": "2026-12-08",
-  "previous_date": "2026-12-07",
+  "asof": "2026-12-09",
+  "previous_date": "2026-12-08",
   "price": {
-    "close": 665.15,
-    "previous_close": 678.12,
-    "change": -12.97,
-    "change_percent": -1.9126
+    "close": 725.2,
+    "previous_close": 665.15,
+    "change": 60.05,
+    "change_percent": 9.028
   },
   "volume": {
-    "current": 25006500,
-    "previous": 31010300,
-    "change_percent": -19.3607,
-    "average_20d": 35589200.0,
-    "vs_average_20d_percent": -29.7357
+    "current": 33942088,
+    "previous": 25006500,
+    "change_percent": 35.7331,
+    "average_20d": 35865234.4,
+    "vs_average_20d_percent": -5.3621
   },
   "moving_average": {
-    "sma20": 704.6755,
-    "sma50": 839.4324,
-    "sma100": 892.5741,
-    "sma200": 787.963
+    "sma20": 704.68,
+    "sma50": 832.6348,
+    "sma100": 891.1715,
+    "sma200": 789.499
   },
   "distance_to_moving_average_percent": {
-    "sma20": -5.609,
-    "sma50": -20.7619,
-    "sma100": -25.4796,
-    "sma200": -15.5861
+    "sma20": 2.912,
+    "sma50": -12.903,
+    "sma100": -18.624,
+    "sma200": -8.1443
   },
   "range_52week": {
     "high": 1255.0,
     "low": 221.69,
-    "distance_from_high_percent": -47.0,
-    "distance_from_low_percent": 200.0361
+    "distance_from_high_percent": -42.2151,
+    "distance_from_low_percent": 227.1235
   },
   "data_quality": {
-    "history_days": 251,
+    "history_days": 252,
     "sma20_valid": true,
     "sma50_valid": true,
     "sma100_valid": true,
@@ -56,9 +56,9 @@
     ]
   },
   "summary": {
-    "daily_trend": "down",
+    "daily_trend": "up",
     "versus_sma50": "below",
-    "volume_signal": "low volume"
+    "volume_signal": "normal volume"
   },
   "source": "yfinance / Yahoo Finance",
   "calculation": "SMA uses daily Close with auto_adjust=False; 52-week range uses daily High/Low."
