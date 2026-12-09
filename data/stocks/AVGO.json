@@ -6,38 +6,38 @@
   "asof": "2026-12-08",
   "previous_date": "2026-12-07",
   "price": {
-    "close": 305.91,
+    "close": 312.04,
     "previous_close": 310.22,
-    "change": -4.31,
-    "change_percent": -1.3893
+    "change": 1.82,
+    "change_percent": 0.5867
   },
   "volume": {
-    "current": 6132486,
-    "previous": 22462200,
-    "change_percent": -72.6986,
-    "average_20d": 29001844.3,
-    "vs_average_20d_percent": -78.8548
+    "current": 24071900,
+    "previous": 22523600,
+    "change_percent": 6.8741,
+    "average_20d": 29901885.0,
+    "vs_average_20d_percent": -19.497
   },
   "moving_average": {
-    "sma20": 329.021,
-    "sma50": 335.6796,
-    "sma100": 355.9398,
-    "sma200": 366.9792
+    "sma20": 329.3275,
+    "sma50": 335.8022,
+    "sma100": 356.0011,
+    "sma200": 367.0099
   },
   "distance_to_moving_average_percent": {
-    "sma20": -7.0242,
-    "sma50": -8.8685,
-    "sma100": -14.0557,
-    "sma200": -16.6411
+    "sma20": -5.2493,
+    "sma50": -7.0762,
+    "sma100": -12.3486,
+    "sma200": -14.9778
   },
   "range_52week": {
     "high": 495.0,
     "low": 278.0,
-    "distance_from_high_percent": -38.2,
-    "distance_from_low_percent": 10.0396
+    "distance_from_high_percent": -36.9616,
+    "distance_from_low_percent": 12.2446
   },
   "data_quality": {
-    "history_days": 252,
+    "history_days": 251,
     "sma20_valid": true,
     "sma50_valid": true,
     "sma100_valid": true,
@@ -56,9 +56,9 @@
     ]
   },
   "summary": {
-    "daily_trend": "down",
+    "daily_trend": "up",
     "versus_sma50": "below",
-    "volume_signal": "low volume"
+    "volume_signal": "normal volume"
   },
   "source": "yfinance / Yahoo Finance",
   "calculation": "SMA uses daily Close with auto_adjust=False; 52-week range uses daily High/Low."
