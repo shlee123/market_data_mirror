@@ -3,38 +3,38 @@
   "name": "SanDisk",
   "currency": "USD",
   "exchange": "NMS",
-  "asof": "2026-12-10",
-  "previous_date": "2026-12-09",
+  "asof": "2026-12-11",
+  "previous_date": "2026-12-10",
   "price": {
-    "close": 85.43,
-    "previous_close": 93.42,
-    "change": -7.99,
-    "change_percent": -8.5528
+    "close": 85.59,
+    "previous_close": 85.43,
+    "change": 0.16,
+    "change_percent": 0.1873
   },
   "volume": {
-    "current": 96902000,
-    "previous": 118597400,
-    "change_percent": -18.2933,
-    "average_20d": 117668980.0,
-    "vs_average_20d_percent": -17.6486
+    "current": 91638690,
+    "previous": 98351600,
+    "change_percent": -6.8254,
+    "average_20d": 117018514.5,
+    "vs_average_20d_percent": -21.6887
   },
   "moving_average": {
-    "sma20": 93.0262,
-    "sma50": 135.9295,
-    "sma100": 163.8214,
-    "sma200": 161.5451
+    "sma20": 91.4466,
+    "sma50": 133.1721,
+    "sma100": 162.6782,
+    "sma200": 161.5656
   },
   "distance_to_moving_average_percent": {
-    "sma20": -8.1657,
-    "sma50": -37.1512,
-    "sma100": -47.8517,
-    "sma200": -47.1169
+    "sma20": -6.4044,
+    "sma50": -35.7298,
+    "sma100": -47.3869,
+    "sma200": -47.0246
   },
   "range_52week": {
     "high": 294.2987,
     "low": 24.9375,
-    "distance_from_high_percent": -70.9717,
-    "distance_from_low_percent": 242.5764
+    "distance_from_high_percent": -70.9173,
+    "distance_from_low_percent": 243.218
   },
   "data_quality": {
     "history_days": 251,
@@ -56,9 +56,9 @@
     ]
   },
   "summary": {
-    "daily_trend": "down",
+    "daily_trend": "up",
     "versus_sma50": "below",
-    "volume_signal": "normal volume"
+    "volume_signal": "low volume"
   },
   "source": "yfinance / Yahoo Finance",
   "calculation": "SMA uses daily Close with auto_adjust=False; 52-week range uses daily High/Low."
