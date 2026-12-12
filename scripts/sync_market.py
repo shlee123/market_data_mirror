@@ -47,6 +47,26 @@ TW_WATCHLIST = {
 }
 
 CORPORATE_ACTIONS = {
+    "2449": {
+        "type": "cash_and_stock_dividend",
+        "description": "2025年度現金股利每股1元、股票股利每股0.5元；2026-07-28除權息",
+        "ex_date": "2026-07-28",
+        "cash_dividend": 1.0,
+        "stock_dividend": 0.5,
+        "share_factor": 1.05,
+        "officially_verified": True,
+        "source": "KYEC IR dividend page and 2026-07-10 ex-dividend/ex-rights announcement",
+    },
+    "2515": {
+        "type": "stock_dividend",
+        "description": "2025年度股票股利每股0.501元；2026-07-16除權",
+        "ex_date": "2026-07-16",
+        "cash_dividend": 0.0,
+        "stock_dividend": 0.501,
+        "share_factor": 1.0501,
+        "officially_verified": True,
+        "source": "2026-06-30 ex-rights reference-date announcement (MOPS)",
+    },
     "6176": {
         "type": "capital_reduction",
         "description": "減資換股整理期間",
@@ -213,7 +233,77 @@ def corporate_state(code, market_date):
     }
 
 
+def apply_known_taiwan_corporate_action(df, tw_code):
+    """Normalize pre-ex-date OHLC to the post-action share-price basis.
+    Yahoo may already have applied a stock split adjustment. Detect that conservatively
+    from the last pre-ex close vs ex-date close; if ambiguous, do not guess.
+    """
+    action = CORPORATE_ACTIONS.get(tw_code)
+    if not action or not action.get("officially_verified") or "ex_date" not in action:
+        return df, None
+    ex_date = pd.Timestamp(action["ex_date"])
+    out = df.copy()
+    dates = pd.to_datetime(out.index).tz_localize(None)
+    before = dates < ex_date
+    on_or_after = dates >= ex_date
+    if not before.any() or not on_or_after.any():
+        return out, {"status": "insufficient_history", "applied": False}
+    pre_idx = out.index[before][-1]
+    ex_idx = out.index[on_or_after][0]
+    pre_close = finite(out.loc[pre_idx, "Close"])
+    ex_close = finite(out.loc[ex_idx, "Close"])
+    if not pre_close or not ex_close:
+        return out, {"status": "insufficient_reference_prices", "applied": False}
+    observed_ratio = pre_close / ex_close
+    share_factor = float(action["share_factor"])
+    # If the vendor history still contains pre-action nominal prices, the ratio
+    # should be near the share factor; if already split-adjusted, it should be near 1.
+    raw_distance = abs(observed_ratio / share_factor - 1.0)
+    adjusted_distance = abs(observed_ratio - 1.0)
+    if raw_distance <= 0.035 and raw_distance < adjusted_distance:
+        factor_mode = "full_rights_adjustment"
+        cash = float(action.get("cash_dividend", 0.0))
+        stock = float(action.get("stock_dividend", 0.0))
+        def convert(value):
+            value = pd.to_numeric(value, errors="coerce")
+            return (value - cash) / (1.0 + stock / 10.0)
+    elif adjusted_distance <= 0.035 and adjusted_distance < raw_distance:
+        factor_mode = "vendor_split_adjusted_cash_only"
+        cash = float(action.get("cash_dividend", 0.0))
+        def convert(value):
+            value = pd.to_numeric(value, errors="coerce")
+            return value - cash / share_factor
+    else:
+        return out, {
+            "status": "ambiguous_vendor_price_basis",
+            "applied": False,
+            "observed_pre_ex_to_ex_close_ratio": rnd(observed_ratio, 6),
+            "expected_share_factor": share_factor,
+            "note": "無法可靠判定 Yahoo 歷史價是否已先做配股調整；停止自動重算以避免重複調整。",
+        }
+    for col in ("Open", "High", "Low", "Close"):
+        if col in out.columns:
+            out.loc[before, col] = convert(out.loc[before, col])
+    # Adj Close is not used in SMA/52-week calculations; leave vendor field intact.
+    return out, {
+        "status": "adjusted",
+        "applied": True,
+        "mode": factor_mode,
+        "ex_date": action["ex_date"],
+        "cash_dividend_per_share": action.get("cash_dividend", 0.0),
+        "stock_dividend_per_share": action.get("stock_dividend", 0.0),
+        "share_factor": share_factor,
+        "pre_ex_close_original": rnd(pre_close),
+        "pre_ex_close_comparable": rnd(out.loc[pre_idx, "Close"]),
+        "ex_date_close": rnd(ex_close),
+        "source": action["source"],
+    }
+
+
 def build_record(symbol, name, df, market=None, tw_code=None, market_date=None, is_index=False):
+    corporate_action_adjustment = None
+    if tw_code in ("2449", "2515"):
+        df, corporate_action_adjustment = apply_known_taiwan_corporate_action(df, tw_code)
     latest = df.iloc[-1]
     previous = df.iloc[-2]
     close = finite(latest["Close"])
@@ -234,12 +324,17 @@ def build_record(symbol, name, df, market=None, tw_code=None, market_date=None, 
     )
 
     split_detected, split_date, split_ratio, split_source = detect_split(df)
+    if tw_code in ("2449", "2515") and corporate_action_adjustment and corporate_action_adjustment.get("applied"):
+        # Officially verified stock-dividend event, not an unexplained split anomaly.
+        split_detected, split_date, split_ratio, split_source = False, None, None, "official_corporate_action"
     gap_detected, gap_percent, gap_date = largest_gap(df)
     adj_divergence = adjusted_divergence(df)
 
     warning = "green"
     notes = []
     if split_detected or (gap_percent is not None and gap_percent >= 50):
+        warning = "red"
+    if tw_code in ("2449", "2515") and corporate_action_adjustment and not corporate_action_adjustment.get("applied"):
         warning = "red"
     elif gap_detected or len(df) < 200 or adj_divergence:
         warning = "yellow"
@@ -250,6 +345,11 @@ def build_record(symbol, name, df, market=None, tw_code=None, market_date=None, 
         notes.append(
             f"Split/corporate-action signal detected near {split_date}; verify historical continuity."
         )
+    if corporate_action_adjustment:
+        if corporate_action_adjustment.get("applied"):
+            notes.append("Official stock-dividend/cash-dividend event normalized to post-action comparable price basis.")
+        else:
+            notes.append("Official corporate action exists, but vendor price basis is ambiguous; technical metrics require manual verification.")
     if gap_detected:
         notes.append(f"Large single-day Close gap detected ({gap_percent}%) near {gap_date}.")
     if adj_divergence:
@@ -356,6 +456,11 @@ def build_record(symbol, name, df, market=None, tw_code=None, market_date=None, 
         record["market"] = market
     if tw_code:
         record["tw_code"] = tw_code
+    if corporate_action_adjustment:
+        record["corporate_action_adjustment"] = corporate_action_adjustment
+        record["data_quality"]["possible_split_detected"] = False if corporate_action_adjustment.get("applied") else record["data_quality"]["possible_split_detected"]
+        if corporate_action_adjustment.get("applied"):
+            record["data_quality"]["warning_level"] = "yellow" if adj_divergence or gap_detected else "green"
 
     if is_index:
         record["volume"] = {
