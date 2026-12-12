@@ -506,13 +506,20 @@ def build_record(symbol, name, df, market=None, tw_code=None, market_date=None, 
         record["data_quality"]["symbol_asof"] = asof
         record["data_quality"]["corporate_action_active"] = state["corporate_action_active"]
 
+        corporate_action_basis_valid = not (
+            tw_code in ("2449", "2515")
+            and corporate_action_adjustment
+            and not corporate_action_adjustment.get("applied")
+        )
         record["technical_analysis"] = {
-            "valid": (not stale) and state["technical_analysis_valid"],
+            "valid": (not stale) and state["technical_analysis_valid"] and corporate_action_basis_valid,
             "status": (
                 "suspended"
                 if state["price_basis_reset_pending"]
                 else "stale_data"
                 if stale
+                else "corporate_action_unverified"
+                if not corporate_action_basis_valid
                 else "valid"
             ),
             "reason": (
@@ -520,6 +527,8 @@ def build_record(symbol, name, df, market=None, tw_code=None, market_date=None, 
                 if state["price_basis_reset_pending"]
                 else "latest_price_not_aligned_with_market_date"
                 if stale
+                else "corporate_action_vendor_price_basis_ambiguous"
+                if not corporate_action_basis_valid
                 else None
             ),
         }
