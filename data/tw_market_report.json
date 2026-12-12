@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T03:04:12.986314Z",
+  "generated_at": "2026-12-12T03:05:16.154053Z",
   "market": "Taiwan",
   "market_date": "2026-12-11",
   "indices": {
@@ -436,9 +436,9 @@
         "verified_corporate_action": "2025年度現金股利每股1元、股票股利每股0.5元；2026-07-28除權息"
       },
       "technical_analysis": {
-        "valid": true,
-        "status": "valid",
-        "reason": null
+        "valid": false,
+        "status": "corporate_action_unverified",
+        "reason": "corporate_action_vendor_price_basis_ambiguous"
       }
     },
     "2515": {
