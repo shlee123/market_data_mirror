@@ -1,21 +1,25 @@
 {
-  "timestamp": "2026-12-11T22:36:41.847112Z",
+  "timestamp": "2026-12-12T03:03:00.885139Z",
   "return_code": 0,
   "success": true,
   "log_tail": [
+    "WARNING: partial failures present",
     "{",
-    "  \"sync_status\": \"success\",",
-    "  \"synced_at\": \"2026-12-11T22:36:33.482990Z\",",
+    "  \"sync_status\": \"partial_success\",",
+    "  \"synced_at\": \"2026-12-12T03:02:47.617376Z\",",
     "  \"source\": \"yfinance / Yahoo Finance\",",
     "  \"backend\": \"GitHub Actions\",",
     "  \"worker_dependency\": false,",
     "  \"us_watchlist_count\": 13,",
     "  \"us_success_count\": 13,",
     "  \"tw_watchlist_count\": 8,",
-    "  \"tw_success_count\": 8,",
-    "  \"failures\": {},",
-    "  \"market_generated_at\": \"2026-12-11T22:36:33.482990Z\",",
-    "  \"tw_market_generated_at\": \"2026-12-11T22:36:33.482990Z\"",
+    "  \"tw_success_count\": 6,",
+    "  \"failures\": {",
+    "    \"TW:2449:2449.TW\": \"'expected_resume_date'\",",
+    "    \"TW:2515:2515.TW\": \"'expected_resume_date'\"",
+    "  },",
+    "  \"market_generated_at\": \"2026-12-12T03:02:47.617376Z\",",
+    "  \"tw_market_generated_at\": \"2026-12-12T03:02:47.617376Z\"",
     "}"
   ]
 }
