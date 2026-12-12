@@ -196,6 +196,26 @@ def corporate_state(code, market_date):
             "technical_analysis_valid": True,
         }
 
+    # Dividend/stock-dividend events are not trading suspensions. Their
+    # price-basis normalization is handled separately in build_record().
+    # Only capital-reduction events use the suspension/resumption state machine.
+    if action.get("type") != "capital_reduction":
+        return {
+            "status": "normal",
+            "trading": True,
+            "corporate_action_active": False,
+            "reason": None,
+            "last_trading_date": None,
+            "last_trading_close": None,
+            "suspension_start_date": None,
+            "suspension_end_date": None,
+            "expected_resume_date": None,
+            "price_basis_reset": False,
+            "price_basis_reset_pending": False,
+            "technical_analysis_valid": True,
+            "verified_corporate_action": action.get("description"),
+        }
+
     if market_date < action["expected_resume_date"]:
         return {
             "status": "corporate_action",
