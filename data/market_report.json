@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T03:05:16.154053Z",
+  "generated_at": "2026-12-14T05:56:04.264271Z",
   "market": "US",
   "indices": {
     "sp500": {
@@ -16,11 +16,11 @@
         "change_percent": 0.2782
       },
       "volume": {
-        "current": 3638493000,
+        "current": 6409710000,
         "previous": 5421020000,
-        "change_percent": -32.8818,
-        "average_20d": 5219037650.0,
-        "vs_average_20d_percent": -30.2842
+        "change_percent": 18.2381,
+        "average_20d": 5357598500.0,
+        "vs_average_20d_percent": 19.6377
       },
       "moving_average": {
         "sma20": 7267.5419,
@@ -62,7 +62,7 @@
       "summary": {
         "daily_trend": "up",
         "versus_sma50": "below",
-        "volume_signal": "low volume"
+        "volume_signal": "normal volume"
       },
       "source": "yfinance / Yahoo Finance",
       "calculation": "SMA uses daily Close with auto_adjust=False; 52-week range uses daily High/Low."
@@ -81,11 +81,11 @@
         "change_percent": 1.0869
       },
       "volume": {
-        "current": 9732739000,
+        "current": 10774480000,
         "previous": 9375210000,
-        "change_percent": 3.8136,
-        "average_20d": 9607617450.0,
-        "vs_average_20d_percent": 1.3023
+        "change_percent": 14.9252,
+        "average_20d": 9659704500.0,
+        "vs_average_20d_percent": 11.5405
       },
       "moving_average": {
         "sma20": 24110.2761,
@@ -146,11 +146,11 @@
         "change_percent": -0.3148
       },
       "volume": {
-        "current": 606975879,
+        "current": 606970000,
         "previous": 607510000,
-        "change_percent": -0.0879,
-        "average_20d": 689067793.95,
-        "vs_average_20d_percent": -11.9135
+        "change_percent": -0.0889,
+        "average_20d": 689067500.0,
+        "vs_average_20d_percent": -11.9143
       },
       "moving_average": {
         "sma20": 50385.0346,
