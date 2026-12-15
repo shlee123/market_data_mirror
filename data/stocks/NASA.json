@@ -3,41 +3,41 @@
   "name": "Tema Space Innovators ETF",
   "currency": "USD",
   "exchange": "PCX",
-  "asof": "2026-12-14",
-  "previous_date": "2026-12-11",
+  "asof": "2026-12-15",
+  "previous_date": "2026-12-14",
   "price": {
-    "close": 19.22,
-    "previous_close": 19.58,
-    "change": -0.36,
-    "change_percent": -1.8386
+    "close": 19.71,
+    "previous_close": 19.22,
+    "change": 0.49,
+    "change_percent": 2.5494
   },
   "volume": {
-    "current": 3885100,
-    "previous": 1131600,
-    "change_percent": 243.328,
-    "average_20d": 1672480.0,
-    "vs_average_20d_percent": 132.2958
+    "current": 332263,
+    "previous": 3885100,
+    "change_percent": -91.4478,
+    "average_20d": 1632963.15,
+    "vs_average_20d_percent": -79.6528
   },
   "moving_average": {
-    "sma20": 19.314,
-    "sma50": 20.6576,
-    "sma100": 22.2946,
+    "sma20": 19.306,
+    "sma50": 20.5452,
+    "sma100": 22.2703,
     "sma200": null
   },
   "distance_to_moving_average_percent": {
-    "sma20": -0.4867,
-    "sma50": -6.9592,
-    "sma100": -13.7908,
+    "sma20": 2.0926,
+    "sma50": -4.0652,
+    "sma100": -11.4965,
     "sma200": null
   },
   "range_52week": {
     "high": 42.68,
     "low": 16.14,
-    "distance_from_high_percent": -54.9672,
-    "distance_from_low_percent": 19.083
+    "distance_from_high_percent": -53.8191,
+    "distance_from_low_percent": 22.119
   },
   "data_quality": {
-    "history_days": 179,
+    "history_days": 180,
     "sma20_valid": true,
     "sma50_valid": true,
     "sma100_valid": true,
@@ -56,9 +56,9 @@
     ]
   },
   "summary": {
-    "daily_trend": "down",
+    "daily_trend": "up",
     "versus_sma50": "below",
-    "volume_signal": "high volume"
+    "volume_signal": "low volume"
   },
   "source": "yfinance / Yahoo Finance",
   "calculation": "SMA uses daily Close with auto_adjust=False; 52-week range uses daily High/Low."
