@@ -12,11 +12,11 @@
     "change_percent": -4.0071
   },
   "volume": {
-    "current": 46878305,
-    "previous": 60746100,
-    "change_percent": -22.8291,
-    "average_20d": 39098735.25,
-    "vs_average_20d_percent": 19.8972
+    "current": 46961800,
+    "previous": 60833600,
+    "change_percent": -22.8029,
+    "average_20d": 39107285.0,
+    "vs_average_20d_percent": 20.0845
   },
   "moving_average": {
     "sma20": 59.649,
@@ -58,7 +58,7 @@
   "summary": {
     "daily_trend": "down",
     "versus_sma50": "below",
-    "volume_signal": "normal volume"
+    "volume_signal": "high volume"
   },
   "source": "yfinance / Yahoo Finance",
   "calculation": "SMA uses daily Close with auto_adjust=False; 52-week range uses daily High/Low."
