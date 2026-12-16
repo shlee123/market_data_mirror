@@ -3,41 +3,41 @@
   "name": "NVIDIA",
   "currency": "USD",
   "exchange": "NMS",
-  "asof": "2026-12-15",
-  "previous_date": "2026-12-14",
+  "asof": "2026-12-16",
+  "previous_date": "2026-12-15",
   "price": {
-    "close": 117.7165,
-    "previous_close": 123.62,
-    "change": -5.9035,
-    "change_percent": -4.7755
+    "close": 118.864,
+    "previous_close": 119.22,
+    "change": -0.356,
+    "change_percent": -0.2986
   },
   "volume": {
-    "current": 296020776,
-    "previous": 213261600,
-    "change_percent": 38.8064,
-    "average_20d": 332829218.8,
-    "vs_average_20d_percent": -11.0593
+    "current": 118121143,
+    "previous": 297959200,
+    "change_percent": -60.3566,
+    "average_20d": 318482942.15,
+    "vs_average_20d_percent": -62.9113
   },
   "moving_average": {
-    "sma20": 141.8228,
-    "sma50": 180.2067,
-    "sma100": 199.5631,
-    "sma200": 199.6431
+    "sma20": 140.0682,
+    "sma50": 177.8293,
+    "sma100": 198.8016,
+    "sma200": 199.3447
   },
   "distance_to_moving_average_percent": {
-    "sma20": -16.9975,
-    "sma50": -34.677,
-    "sma100": -41.0129,
-    "sma200": -41.0365
+    "sma20": -15.1385,
+    "sma50": -33.1584,
+    "sma100": -40.2097,
+    "sma200": -40.3726
   },
   "range_52week": {
     "high": 243.37,
-    "low": 117.06,
-    "distance_from_high_percent": -51.6306,
-    "distance_from_low_percent": 0.5608
+    "low": 118.25,
+    "distance_from_high_percent": -51.1591,
+    "distance_from_low_percent": 0.5192
   },
   "data_quality": {
-    "history_days": 251,
+    "history_days": 252,
     "sma20_valid": true,
     "sma50_valid": true,
     "sma100_valid": true,
@@ -58,7 +58,7 @@
   "summary": {
     "daily_trend": "down",
     "versus_sma50": "below",
-    "volume_signal": "normal volume"
+    "volume_signal": "low volume"
   },
   "source": "yfinance / Yahoo Finance",
   "calculation": "SMA uses daily Close with auto_adjust=False; 52-week range uses daily High/Low."
