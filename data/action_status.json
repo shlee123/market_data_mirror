@@ -1,9 +1,8 @@
 {
-  "timestamp": "2026-12-18T01:35:53.993507Z",
+  "timestamp": "2026-12-18T11:34:40.441369Z",
   "return_code": 0,
   "success": true,
   "log_tail": [
-    "Crumb fetch rate-limited (HTTP 429), continuing without crumb",
     "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/yfinance/scrapers/quote.py:52: DeprecationWarning: 'Ticker.fast_info' is deprecated, use 'Ticker.info' instead.",
     "  warnings.warn(\"'Ticker.fast_info' is deprecated, use 'Ticker.info' instead.\", DeprecationWarning)",
     "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/yfinance/scrapers/quote.py:52: DeprecationWarning: 'Ticker.fast_info' is deprecated, use 'Ticker.info' instead.",
@@ -56,7 +55,7 @@
     "  warnings.warn(\"'Ticker.fast_info' is deprecated, use 'Ticker.info' instead.\", DeprecationWarning)",
     "{",
     "  \"sync_status\": \"success\",",
-    "  \"synced_at\": \"2026-12-18T01:35:43.475693Z\",",
+    "  \"synced_at\": \"2026-12-18T11:34:31.129869Z\",",
     "  \"source\": \"yfinance / Yahoo Finance\",",
     "  \"backend\": \"GitHub Actions\",",
     "  \"worker_dependency\": false,",
@@ -65,8 +64,8 @@
     "  \"tw_watchlist_count\": 8,",
     "  \"tw_success_count\": 8,",
     "  \"failures\": {},",
-    "  \"market_generated_at\": \"2026-12-18T01:35:43.475693Z\",",
-    "  \"tw_market_generated_at\": \"2026-12-18T01:35:43.475693Z\"",
+    "  \"market_generated_at\": \"2026-12-18T11:34:31.129869Z\",",
+    "  \"tw_market_generated_at\": \"2026-12-18T11:34:31.129869Z\"",
     "}"
   ]
 }

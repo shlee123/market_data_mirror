@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T01:35:43.475693Z",
+  "generated_at": "2026-12-18T11:34:31.129869Z",
   "market": "US",
   "indices": {
     "sp500": {
@@ -16,11 +16,11 @@
         "change_percent": 3.1907
       },
       "volume": {
-        "current": 3752076000,
+        "current": 5906370000,
         "previous": 6076920000,
-        "change_percent": -38.2569,
-        "average_20d": 5413131800.0,
-        "vs_average_20d_percent": -30.6857
+        "change_percent": -2.8065,
+        "average_20d": 5520846500.0,
+        "vs_average_20d_percent": 6.9831
       },
       "moving_average": {
         "sma20": 7187.857,
@@ -62,7 +62,7 @@
       "summary": {
         "daily_trend": "up",
         "versus_sma50": "below",
-        "volume_signal": "low volume"
+        "volume_signal": "normal volume"
       },
       "source": "yfinance / Yahoo Finance",
       "calculation": "SMA uses daily Close with auto_adjust=False; 52-week range uses daily High/Low."
@@ -75,21 +75,21 @@
       "asof": "2026-12-17",
       "previous_date": "2026-12-16",
       "price": {
-        "close": 24420.1758,
+        "close": 24420.1797,
         "previous_close": 23448.5,
-        "change": 971.6758,
+        "change": 971.6797,
         "change_percent": 4.1439
       },
       "volume": {
-        "current": 8404252000,
+        "current": 9652440000,
         "previous": 9740620000,
-        "change_percent": -13.7195,
-        "average_20d": 9694721600.0,
-        "vs_average_20d_percent": -13.3111
+        "change_percent": -0.9053,
+        "average_20d": 9757131000.0,
+        "vs_average_20d_percent": -1.073
       },
       "moving_average": {
-        "sma20": 23904.2543,
-        "sma50": 25074.1035,
+        "sma20": 23904.2545,
+        "sma50": 25074.1036,
         "sma100": 25768.5976,
         "sma200": 25261.6747
       },
@@ -146,11 +146,11 @@
         "change_percent": 2.2067
       },
       "volume": {
-        "current": 806326016,
+        "current": 787920000,
         "previous": 736260000,
-        "change_percent": 9.5165,
-        "average_20d": 689735800.8,
-        "vs_average_20d_percent": 16.9036
+        "change_percent": 7.0165,
+        "average_20d": 688815500.0,
+        "vs_average_20d_percent": 14.3877
       },
       "moving_average": {
         "sma20": 49794.5324,
@@ -207,35 +207,35 @@
       "asof": "2026-12-17",
       "previous_date": "2026-12-16",
       "price": {
-        "close": 188.0368,
+        "close": 192.6,
         "previous_close": 170.79,
-        "change": 17.2468,
-        "change_percent": 10.0983
+        "change": 21.81,
+        "change_percent": 12.7701
       },
       "volume": {
-        "current": 12668428,
+        "current": 12737600,
         "previous": 7546300,
-        "change_percent": 67.876,
-        "average_20d": 6206766.4,
-        "vs_average_20d_percent": 104.1067
+        "change_percent": 68.7927,
+        "average_20d": 6210225.0,
+        "vs_average_20d_percent": 105.1069
       },
       "moving_average": {
-        "sma20": 165.5478,
-        "sma50": 194.5111,
-        "sma100": 231.4363,
-        "sma200": 238.0959
+        "sma20": 165.776,
+        "sma50": 194.6024,
+        "sma100": 231.4819,
+        "sma200": 238.1187
       },
       "distance_to_moving_average_percent": {
-        "sma20": 13.5846,
-        "sma50": -3.3285,
-        "sma100": -18.7522,
-        "sma200": -21.0248
+        "sma20": 16.1809,
+        "sma50": -1.029,
+        "sma100": -16.7969,
+        "sma200": -19.116
       },
       "range_52week": {
         "high": 452.7,
         "low": 100.02,
-        "distance_from_high_percent": -58.4633,
-        "distance_from_low_percent": 87.9992
+        "distance_from_high_percent": -57.4553,
+        "distance_from_low_percent": 92.5615
       },
       "data_quality": {
         "history_days": 251,
@@ -272,35 +272,35 @@
       "asof": "2026-12-17",
       "previous_date": "2026-12-16",
       "price": {
-        "close": 91.3018,
+        "close": 96.55,
         "previous_close": 92.01,
-        "change": -0.7082,
-        "change_percent": -0.7697
+        "change": 4.54,
+        "change_percent": 4.9342
       },
       "volume": {
-        "current": 105669071,
+        "current": 109312300,
         "previous": 106734700,
-        "change_percent": -0.9984,
-        "average_20d": 116222003.55,
-        "vs_average_20d_percent": -9.08
+        "change_percent": 2.415,
+        "average_20d": 116404165.0,
+        "vs_average_20d_percent": -6.0924
       },
       "moving_average": {
-        "sma20": 88.6123,
-        "sma50": 123.2648,
-        "sma100": 159.4193,
-        "sma200": 161.8126
+        "sma20": 88.8747,
+        "sma50": 123.3697,
+        "sma100": 159.4718,
+        "sma200": 161.8388
       },
       "distance_to_moving_average_percent": {
-        "sma20": 3.0351,
-        "sma50": -25.9304,
-        "sma100": -42.7285,
-        "sma200": -43.5756
+        "sma20": 8.6361,
+        "sma50": -21.7393,
+        "sma100": -39.4564,
+        "sma200": -40.3419
       },
       "range_52week": {
         "high": 294.2987,
         "low": 26.75,
-        "distance_from_high_percent": -68.9765,
-        "distance_from_low_percent": 241.3151
+        "distance_from_high_percent": -67.1932,
+        "distance_from_low_percent": 260.9346
       },
       "data_quality": {
         "history_days": 251,
@@ -322,7 +322,7 @@
         ]
       },
       "summary": {
-        "daily_trend": "down",
+        "daily_trend": "up",
         "versus_sma50": "below",
         "volume_signal": "normal volume"
       },
@@ -337,35 +337,35 @@
       "asof": "2026-12-17",
       "previous_date": "2026-12-16",
       "price": {
-        "close": 172.5,
+        "close": 176.69,
         "previous_close": 159.15,
-        "change": 13.35,
-        "change_percent": 8.3883
+        "change": 17.54,
+        "change_percent": 11.0211
       },
       "volume": {
-        "current": 32305975,
+        "current": 32794500,
         "previous": 23943300,
-        "change_percent": 34.927,
-        "average_20d": 29134488.75,
-        "vs_average_20d_percent": 10.8857
+        "change_percent": 36.9673,
+        "average_20d": 29158915.0,
+        "vs_average_20d_percent": 12.4682
       },
       "moving_average": {
-        "sma20": 147.207,
-        "sma50": 181.5516,
-        "sma100": 206.9899,
-        "sma200": 194.8395
+        "sma20": 147.4165,
+        "sma50": 181.6354,
+        "sma100": 207.0318,
+        "sma200": 194.8604
       },
       "distance_to_moving_average_percent": {
-        "sma20": 17.1819,
-        "sma50": -4.9857,
-        "sma100": -16.6626,
-        "sma200": -11.4656
+        "sma20": 19.8577,
+        "sma50": -2.7227,
+        "sma100": -14.6556,
+        "sma200": -9.3248
       },
       "range_52week": {
         "high": 329.88,
         "low": 70.69,
-        "distance_from_high_percent": -47.7083,
-        "distance_from_low_percent": 144.0232
+        "distance_from_high_percent": -46.4381,
+        "distance_from_low_percent": 149.9505
       },
       "data_quality": {
         "history_days": 251,
@@ -402,35 +402,35 @@
       "asof": "2026-12-17",
       "previous_date": "2026-12-16",
       "price": {
-        "close": 803.0,
+        "close": 859.81,
         "previous_close": 801.79,
-        "change": 1.21,
-        "change_percent": 0.1509
+        "change": 58.02,
+        "change_percent": 7.2363
       },
       "volume": {
-        "current": 48325541,
+        "current": 50559100,
         "previous": 43392100,
-        "change_percent": 11.3694,
-        "average_20d": 41003177.05,
-        "vs_average_20d_percent": 17.858
+        "change_percent": 16.5168,
+        "average_20d": 41114855.0,
+        "vs_average_20d_percent": 22.9704
       },
       "moving_average": {
-        "sma20": 706.847,
-        "sma50": 795.2986,
-        "sma100": 881.2306,
-        "sma200": 800.0892
+        "sma20": 709.6875,
+        "sma50": 796.4348,
+        "sma100": 881.7987,
+        "sma200": 800.3733
       },
       "distance_to_moving_average_percent": {
-        "sma20": 13.6031,
-        "sma50": 0.9684,
-        "sma100": -8.8774,
-        "sma200": 0.3638
+        "sma20": 21.1533,
+        "sma50": 7.9574,
+        "sma100": -2.4936,
+        "sma200": 7.4261
       },
       "range_52week": {
         "high": 1255.0,
         "low": 245.0,
-        "distance_from_high_percent": -36.0159,
-        "distance_from_low_percent": 227.7551
+        "distance_from_high_percent": -31.4892,
+        "distance_from_low_percent": 250.9429
       },
       "data_quality": {
         "history_days": 251,
@@ -454,7 +454,7 @@
       "summary": {
         "daily_trend": "up",
         "versus_sma50": "above",
-        "volume_signal": "normal volume"
+        "volume_signal": "high volume"
       },
       "source": "yfinance / Yahoo Finance",
       "calculation": "SMA uses daily Close with auto_adjust=False; 52-week range uses daily High/Low."
@@ -467,35 +467,35 @@
       "asof": "2026-12-17",
       "previous_date": "2026-12-16",
       "price": {
-        "close": 135.04,
+        "close": 137.77,
         "previous_close": 123.28,
-        "change": 11.76,
-        "change_percent": 9.5393
+        "change": 14.49,
+        "change_percent": 11.7537
       },
       "volume": {
-        "current": 382040245,
+        "current": 386340900,
         "previous": 312834900,
-        "change_percent": 22.122,
-        "average_20d": 330131712.25,
-        "vs_average_20d_percent": 15.7236
+        "change_percent": 23.4967,
+        "average_20d": 330346745.0,
+        "vs_average_20d_percent": 16.9501
       },
       "moving_average": {
-        "sma20": 139.493,
-        "sma50": 175.869,
-        "sma100": 198.2261,
-        "sma200": 199.1268
+        "sma20": 139.6295,
+        "sma50": 175.9236,
+        "sma100": 198.2534,
+        "sma200": 199.1405
       },
       "distance_to_moving_average_percent": {
-        "sma20": -3.1923,
-        "sma50": -23.2156,
-        "sma100": -31.8758,
-        "sma200": -32.1839
+        "sma20": -1.3317,
+        "sma50": -21.6876,
+        "sma100": -30.5081,
+        "sma200": -30.8177
       },
       "range_52week": {
         "high": 243.37,
         "low": 118.25,
-        "distance_from_high_percent": -44.5125,
-        "distance_from_low_percent": 14.1987
+        "distance_from_high_percent": -43.3907,
+        "distance_from_low_percent": 16.5074
       },
       "data_quality": {
         "history_days": 251,
@@ -532,35 +532,35 @@
       "asof": "2026-12-17",
       "previous_date": "2026-12-16",
       "price": {
-        "close": 383.9995,
+        "close": 389.05,
         "previous_close": 360.68,
-        "change": 23.3195,
-        "change_percent": 6.4654
+        "change": 28.37,
+        "change_percent": 7.8657
       },
       "volume": {
-        "current": 41039347,
+        "current": 42499900,
         "previous": 37803000,
-        "change_percent": 8.5611,
-        "average_20d": 34190782.35,
-        "vs_average_20d_percent": 20.0304
+        "change_percent": 12.4247,
+        "average_20d": 34263810.0,
+        "vs_average_20d_percent": 24.0373
       },
       "moving_average": {
-        "sma20": 330.0755,
-        "sma50": 334.0558,
-        "sma100": 353.327,
-        "sma200": 367.9266
+        "sma20": 330.328,
+        "sma50": 334.1568,
+        "sma100": 353.3775,
+        "sma200": 367.9518
       },
       "distance_to_moving_average_percent": {
-        "sma20": 16.3369,
-        "sma50": 14.9507,
-        "sma100": 8.6811,
-        "sma200": 4.3685
+        "sma20": 17.7769,
+        "sma50": 16.4274,
+        "sma100": 10.0947,
+        "sma200": 5.734
       },
       "range_52week": {
         "high": 495.0,
         "low": 278.0,
-        "distance_from_high_percent": -22.4243,
-        "distance_from_low_percent": 38.1293
+        "distance_from_high_percent": -21.404,
+        "distance_from_low_percent": 39.946
       },
       "data_quality": {
         "history_days": 251,
@@ -597,35 +597,35 @@
       "asof": "2026-12-17",
       "previous_date": "2026-12-16",
       "price": {
-        "close": 20.0913,
+        "close": 20.31,
         "previous_close": 19.33,
-        "change": 0.7613,
-        "change_percent": 3.9384
+        "change": 0.98,
+        "change_percent": 5.0698
       },
       "volume": {
-        "current": 1381919,
+        "current": 1382900,
         "previous": 1415900,
-        "change_percent": -2.4,
-        "average_20d": 1673115.95,
-        "vs_average_20d_percent": -17.4045
+        "change_percent": -2.3307,
+        "average_20d": 1673165.0,
+        "vs_average_20d_percent": -17.3483
       },
       "moving_average": {
-        "sma20": 19.2986,
-        "sma50": 20.3036,
-        "sma100": 22.2172,
+        "sma20": 19.3095,
+        "sma50": 20.308,
+        "sma100": 22.2194,
         "sma200": null
       },
       "distance_to_moving_average_percent": {
-        "sma20": 4.1076,
-        "sma50": -1.0456,
-        "sma100": -9.5687,
+        "sma20": 5.1814,
+        "sma50": 0.0098,
+        "sma100": -8.5934,
         "sma200": null
       },
       "range_52week": {
         "high": 42.68,
         "low": 16.14,
-        "distance_from_high_percent": -52.9257,
-        "distance_from_low_percent": 24.4814
+        "distance_from_high_percent": -52.4133,
+        "distance_from_low_percent": 25.8364
       },
       "data_quality": {
         "history_days": 182,
@@ -648,7 +648,7 @@
       },
       "summary": {
         "daily_trend": "up",
-        "versus_sma50": "below",
+        "versus_sma50": "above",
         "volume_signal": "normal volume"
       },
       "source": "yfinance / Yahoo Finance",
@@ -662,35 +662,35 @@
       "asof": "2026-12-17",
       "previous_date": "2026-12-16",
       "price": {
-        "close": 32.67,
+        "close": 33.56,
         "previous_close": 30.98,
-        "change": 1.69,
-        "change_percent": 5.4551
+        "change": 2.58,
+        "change_percent": 8.328
       },
       "volume": {
-        "current": 3635029,
+        "current": 3675000,
         "previous": 3712100,
-        "change_percent": -2.0762,
-        "average_20d": 3307706.45,
-        "vs_average_20d_percent": 9.8958
+        "change_percent": -0.9994,
+        "average_20d": 3309705.0,
+        "vs_average_20d_percent": 11.0371
       },
       "moving_average": {
-        "sma20": 32.609,
-        "sma50": 36.8358,
-        "sma100": 44.165,
-        "sma200": 54.7406
+        "sma20": 32.6535,
+        "sma50": 36.8536,
+        "sma100": 44.1739,
+        "sma200": 54.745
       },
       "distance_to_moving_average_percent": {
-        "sma20": 0.1871,
-        "sma50": -11.3091,
-        "sma100": -26.0274,
-        "sma200": -40.3185
+        "sma20": 2.7761,
+        "sma50": -8.937,
+        "sma100": -24.0275,
+        "sma200": -38.6976
       },
       "range_52week": {
         "high": 96.68,
         "low": 28.94,
-        "distance_from_high_percent": -66.2081,
-        "distance_from_low_percent": 12.8887
+        "distance_from_high_percent": -65.2875,
+        "distance_from_low_percent": 15.9641
       },
       "data_quality": {
         "history_days": 251,
@@ -727,35 +727,35 @@
       "asof": "2026-12-17",
       "previous_date": "2026-12-16",
       "price": {
-        "close": 36.5,
+        "close": 37.24,
         "previous_close": 33.25,
-        "change": 3.25,
-        "change_percent": 9.7744
+        "change": 3.99,
+        "change_percent": 12.0
       },
       "volume": {
-        "current": 13516520,
+        "current": 13650900,
         "previous": 10002700,
-        "change_percent": 35.1287,
-        "average_20d": 10812766.0,
-        "vs_average_20d_percent": 25.0052
+        "change_percent": 36.4722,
+        "average_20d": 10819485.0,
+        "vs_average_20d_percent": 26.1696
       },
       "moving_average": {
-        "sma20": 37.5428,
-        "sma50": 56.6103,
-        "sma100": 84.7612,
-        "sma200": 112.9906
+        "sma20": 37.5798,
+        "sma50": 56.6251,
+        "sma100": 84.7686,
+        "sma200": 112.9943
       },
       "distance_to_moving_average_percent": {
-        "sma20": -2.7776,
-        "sma50": -35.5241,
-        "sma100": -56.9378,
-        "sma200": -67.6964
+        "sma20": -0.9042,
+        "sma50": -34.2341,
+        "sma100": -56.0686,
+        "sma200": -67.0426
       },
       "range_52week": {
         "high": 233.67,
         "low": 27.78,
-        "distance_from_high_percent": -84.3797,
-        "distance_from_low_percent": 31.3895
+        "distance_from_high_percent": -84.063,
+        "distance_from_low_percent": 34.0533
       },
       "data_quality": {
         "history_days": 251,
@@ -792,35 +792,35 @@
       "asof": "2026-12-17",
       "previous_date": "2026-12-16",
       "price": {
-        "close": 280.1,
+        "close": 287.37,
         "previous_close": 258.98,
-        "change": 21.12,
-        "change_percent": 8.1551
+        "change": 28.39,
+        "change_percent": 10.9622
       },
       "volume": {
-        "current": 7373539,
+        "current": 7401000,
         "previous": 5861000,
-        "change_percent": 25.8068,
-        "average_20d": 8395621.95,
-        "vs_average_20d_percent": -12.174
+        "change_percent": 26.2754,
+        "average_20d": 8396995.0,
+        "vs_average_20d_percent": -11.8613
       },
       "moving_average": {
-        "sma20": 238.2645,
-        "sma50": 233.6956,
-        "sma100": 267.4572,
-        "sma200": 296.2789
+        "sma20": 238.628,
+        "sma50": 233.841,
+        "sma100": 267.5299,
+        "sma200": 296.3152
       },
       "distance_to_moving_average_percent": {
-        "sma20": 17.5584,
-        "sma50": 19.8568,
-        "sma100": 4.727,
-        "sma200": -5.4607
+        "sma20": 20.4259,
+        "sma50": 22.8912,
+        "sma100": 7.416,
+        "sma200": -3.0188
       },
       "range_52week": {
         "high": 440.0,
         "low": 160.23,
-        "distance_from_high_percent": -36.3409,
-        "distance_from_low_percent": 74.8112
+        "distance_from_high_percent": -34.6886,
+        "distance_from_low_percent": 79.3484
       },
       "data_quality": {
         "history_days": 251,
@@ -857,35 +857,35 @@
       "asof": "2026-12-17",
       "previous_date": "2026-12-16",
       "price": {
-        "close": 497.864,
+        "close": 507.18,
         "previous_close": 454.45,
-        "change": 43.414,
-        "change_percent": 9.5531
+        "change": 52.73,
+        "change_percent": 11.603
       },
       "volume": {
-        "current": 30957873,
+        "current": 31193000,
         "previous": 30240500,
-        "change_percent": 2.3722,
-        "average_20d": 34273668.65,
-        "vs_average_20d_percent": -9.6745
+        "change_percent": 3.1497,
+        "average_20d": 34285425.0,
+        "vs_average_20d_percent": -9.0196
       },
       "moving_average": {
-        "sma20": 439.5757,
-        "sma50": 496.0027,
-        "sma100": 509.3235,
-        "sma200": 450.7338
+        "sma20": 440.0415,
+        "sma50": 496.189,
+        "sma100": 509.4167,
+        "sma200": 450.7804
       },
       "distance_to_moving_average_percent": {
-        "sma20": 13.2601,
-        "sma50": 0.3753,
-        "sma100": -2.2499,
-        "sma200": 10.4563
+        "sma20": 15.2573,
+        "sma50": 2.2151,
+        "sma100": -0.4391,
+        "sma200": 12.5115
       },
       "range_52week": {
         "high": 658.52,
         "low": 188.22,
-        "distance_from_high_percent": -24.3965,
-        "distance_from_low_percent": 164.5117
+        "distance_from_high_percent": -22.9818,
+        "distance_from_low_percent": 169.4613
       },
       "data_quality": {
         "history_days": 251,
@@ -922,35 +922,35 @@
       "asof": "2026-12-17",
       "previous_date": "2026-12-16",
       "price": {
-        "close": 57.4597,
+        "close": 58.59,
         "previous_close": 53.65,
-        "change": 3.8097,
-        "change_percent": 7.101
+        "change": 4.94,
+        "change_percent": 9.2078
       },
       "volume": {
-        "current": 114562397,
+        "current": 118349000,
         "previous": 104868200,
-        "change_percent": 9.2442,
-        "average_20d": 109448864.85,
-        "vs_average_20d_percent": 4.6721
+        "change_percent": 12.855,
+        "average_20d": 109638195.0,
+        "vs_average_20d_percent": 7.945
       },
       "moving_average": {
-        "sma20": 56.395,
-        "sma50": 69.3474,
-        "sma100": 85.8263,
-        "sma200": 88.4995
+        "sma20": 56.4515,
+        "sma50": 69.37,
+        "sma100": 85.8376,
+        "sma200": 88.5052
       },
       "distance_to_moving_average_percent": {
-        "sma20": 1.8879,
-        "sma50": -17.1422,
-        "sma100": -33.0512,
-        "sma200": -35.0734
+        "sma20": 3.7882,
+        "sma50": -15.5399,
+        "sma100": -31.7432,
+        "sma200": -33.8005
       },
       "range_52week": {
         "high": 142.35,
         "low": 34.95,
-        "distance_from_high_percent": -59.6349,
-        "distance_from_low_percent": 64.4054
+        "distance_from_high_percent": -58.8409,
+        "distance_from_low_percent": 67.6395
       },
       "data_quality": {
         "history_days": 251,
@@ -987,35 +987,35 @@
       "asof": "2026-12-17",
       "previous_date": "2026-12-16",
       "price": {
-        "close": 60.9302,
+        "close": 60.48,
         "previous_close": 59.6,
-        "change": 1.3302,
-        "change_percent": 2.2319
+        "change": 0.88,
+        "change_percent": 1.4765
       },
       "volume": {
-        "current": 42052092,
+        "current": 42623400,
         "previous": 52333700,
-        "change_percent": -19.6462,
-        "average_20d": 40985854.6,
-        "vs_average_20d_percent": 2.6015
+        "change_percent": -18.5546,
+        "average_20d": 41014420.0,
+        "vs_average_20d_percent": 3.923
       },
       "moving_average": {
-        "sma20": 59.5915,
-        "sma50": 63.1092,
-        "sma100": 69.267,
-        "sma200": 77.8225
+        "sma20": 59.569,
+        "sma50": 63.1002,
+        "sma100": 69.2625,
+        "sma200": 77.8202
       },
       "distance_to_moving_average_percent": {
-        "sma20": 2.2465,
-        "sma50": -3.4527,
-        "sma100": -12.0357,
-        "sma200": -21.7062
+        "sma20": 1.5293,
+        "sma50": -4.1524,
+        "sma100": -12.68,
+        "sma200": -22.2824
       },
       "range_52week": {
         "high": 108.95,
         "low": 56.56,
-        "distance_from_high_percent": -44.0751,
-        "distance_from_low_percent": 7.7267
+        "distance_from_high_percent": -44.4883,
+        "distance_from_low_percent": 6.9307
       },
       "data_quality": {
         "history_days": 251,
