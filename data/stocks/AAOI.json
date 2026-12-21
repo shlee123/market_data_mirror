@@ -3,38 +3,38 @@
   "name": "Applied Optoelectronics",
   "currency": "USD",
   "exchange": "NGM",
-  "asof": "2026-12-17",
-  "previous_date": "2026-12-16",
+  "asof": "2026-12-18",
+  "previous_date": "2026-12-17",
   "price": {
-    "close": 37.24,
-    "previous_close": 33.25,
-    "change": 3.99,
-    "change_percent": 12.0
+    "close": 35.4,
+    "previous_close": 37.24,
+    "change": -1.84,
+    "change_percent": -4.9409
   },
   "volume": {
-    "current": 13650900,
-    "previous": 10002700,
-    "change_percent": 36.4722,
-    "average_20d": 10819485.0,
-    "vs_average_20d_percent": 26.1696
+    "current": 11320800,
+    "previous": 13794800,
+    "change_percent": -17.9343,
+    "average_20d": 10831275.0,
+    "vs_average_20d_percent": 4.5196
   },
   "moving_average": {
-    "sma20": 37.5798,
-    "sma50": 56.6251,
-    "sma100": 84.7686,
-    "sma200": 112.9943
+    "sma20": 37.3768,
+    "sma50": 55.2151,
+    "sma100": 84.3574,
+    "sma200": 112.6656
   },
   "distance_to_moving_average_percent": {
-    "sma20": -0.9042,
-    "sma50": -34.2341,
-    "sma100": -56.0686,
-    "sma200": -67.0426
+    "sma20": -5.2888,
+    "sma50": -35.8871,
+    "sma100": -58.0357,
+    "sma200": -68.5796
   },
   "range_52week": {
     "high": 233.67,
-    "low": 27.78,
-    "distance_from_high_percent": -84.063,
-    "distance_from_low_percent": 34.0533
+    "low": 29.33,
+    "distance_from_high_percent": -84.8504,
+    "distance_from_low_percent": 20.6955
   },
   "data_quality": {
     "history_days": 251,
@@ -56,9 +56,9 @@
     ]
   },
   "summary": {
-    "daily_trend": "up",
+    "daily_trend": "down",
     "versus_sma50": "below",
-    "volume_signal": "high volume"
+    "volume_signal": "normal volume"
   },
   "source": "yfinance / Yahoo Finance",
   "calculation": "SMA uses daily Close with auto_adjust=False; 52-week range uses daily High/Low."
