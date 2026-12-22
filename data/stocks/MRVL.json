@@ -3,38 +3,38 @@
   "name": "Marvell Technology",
   "currency": "USD",
   "exchange": "NMS",
-  "asof": "2026-12-18",
-  "previous_date": "2026-12-17",
+  "asof": "2026-12-21",
+  "previous_date": "2026-12-18",
   "price": {
-    "close": 175.2,
-    "previous_close": 176.69,
-    "change": -1.49,
-    "change_percent": -0.8433
+    "close": 174.9,
+    "previous_close": 175.2,
+    "change": -0.3,
+    "change_percent": -0.1712
   },
   "volume": {
-    "current": 35652800,
-    "previous": 32941400,
-    "change_percent": 8.231,
-    "average_20d": 29445710.0,
-    "vs_average_20d_percent": 21.0798
+    "current": 16113600,
+    "previous": 35781200,
+    "change_percent": -54.9663,
+    "average_20d": 28233640.0,
+    "vs_average_20d_percent": -42.9277
   },
   "moving_average": {
-    "sma20": 149.253,
-    "sma50": 179.6462,
-    "sma100": 207.1498,
-    "sma200": 195.358
+    "sma20": 151.884,
+    "sma50": 177.6386,
+    "sma100": 207.0658,
+    "sma200": 195.7847
   },
   "distance_to_moving_average_percent": {
-    "sma20": 17.3846,
-    "sma50": -2.475,
-    "sma100": -15.4235,
-    "sma200": -10.3185
+    "sma20": 15.1537,
+    "sma50": -1.5417,
+    "sma100": -15.5341,
+    "sma200": -10.6672
   },
   "range_52week": {
     "high": 329.88,
     "low": 70.69,
-    "distance_from_high_percent": -46.8898,
-    "distance_from_low_percent": 147.8427
+    "distance_from_high_percent": -46.9807,
+    "distance_from_low_percent": 147.4183
   },
   "data_quality": {
     "history_days": 251,
@@ -58,7 +58,7 @@
   "summary": {
     "daily_trend": "down",
     "versus_sma50": "below",
-    "volume_signal": "high volume"
+    "volume_signal": "low volume"
   },
   "source": "yfinance / Yahoo Finance",
   "calculation": "SMA uses daily Close with auto_adjust=False; 52-week range uses daily High/Low."
