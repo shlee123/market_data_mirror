@@ -3,38 +3,38 @@
   "name": "Arm Holdings",
   "currency": "USD",
   "exchange": "NMS",
-  "asof": "2026-12-21",
-  "previous_date": "2026-12-18",
+  "asof": "2026-12-22",
+  "previous_date": "2026-12-21",
   "price": {
-    "close": 197.2,
-    "previous_close": 195.25,
-    "change": 1.95,
-    "change_percent": 0.9987
+    "close": 188.53,
+    "previous_close": 197.2,
+    "change": -8.67,
+    "change_percent": -4.3966
   },
   "volume": {
-    "current": 4446500,
-    "previous": 7158100,
-    "change_percent": -37.8816,
-    "average_20d": 6065575.0,
-    "vs_average_20d_percent": -26.6929
+    "current": 5444515,
+    "previous": 4446500,
+    "change_percent": 22.445,
+    "average_20d": 5934205.75,
+    "vs_average_20d_percent": -8.252
   },
   "moving_average": {
-    "sma20": 168.93,
-    "sma50": 191.62,
-    "sma100": 230.7421,
-    "sma200": 238.906
+    "sma20": 169.523,
+    "sma50": 190.2858,
+    "sma100": 230.2305,
+    "sma200": 239.2605
   },
   "distance_to_moving_average_percent": {
-    "sma20": 16.7347,
-    "sma50": 2.912,
-    "sma100": -14.5366,
-    "sma200": -17.4571
+    "sma20": 11.212,
+    "sma50": -0.9227,
+    "sma100": -18.1125,
+    "sma200": -21.203
   },
   "range_52week": {
     "high": 452.7,
     "low": 100.02,
-    "distance_from_high_percent": -56.4391,
-    "distance_from_low_percent": 97.1606
+    "distance_from_high_percent": -58.3543,
+    "distance_from_low_percent": 88.4923
   },
   "data_quality": {
     "history_days": 251,
@@ -56,9 +56,9 @@
     ]
   },
   "summary": {
-    "daily_trend": "up",
-    "versus_sma50": "above",
-    "volume_signal": "low volume"
+    "daily_trend": "down",
+    "versus_sma50": "below",
+    "volume_signal": "normal volume"
   },
   "source": "yfinance / Yahoo Finance",
   "calculation": "SMA uses daily Close with auto_adjust=False; 52-week range uses daily High/Low."

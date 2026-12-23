@@ -3,38 +3,38 @@
   "name": "Advanced Micro Devices",
   "currency": "USD",
   "exchange": "NMS",
-  "asof": "2026-12-21",
-  "previous_date": "2026-12-18",
+  "asof": "2026-12-22",
+  "previous_date": "2026-12-21",
   "price": {
-    "close": 504.94,
-    "previous_close": 512.84,
-    "change": -7.9,
-    "change_percent": -1.5404
+    "close": 479.8,
+    "previous_close": 504.94,
+    "change": -25.14,
+    "change_percent": -4.9788
   },
   "volume": {
-    "current": 19914900,
-    "previous": 35086000,
-    "change_percent": -43.2398,
-    "average_20d": 29948250.0,
-    "vs_average_20d_percent": -33.5023
+    "current": 24680402,
+    "previous": 19962500,
+    "change_percent": 23.6338,
+    "average_20d": 28484620.1,
+    "vs_average_20d_percent": -13.3553
   },
   "moving_average": {
-    "sma20": 445.2515,
-    "sma50": 491.969,
-    "sma100": 510.445,
-    "sma200": 453.9099
+    "sma20": 446.5685,
+    "sma50": 489.6802,
+    "sma100": 510.4815,
+    "sma200": 455.2955
   },
   "distance_to_moving_average_percent": {
-    "sma20": 13.4056,
-    "sma50": 2.6365,
-    "sma100": -1.0785,
-    "sma200": 11.2423
+    "sma20": 7.4415,
+    "sma50": -2.0177,
+    "sma100": -6.0103,
+    "sma200": 5.3821
   },
   "range_52week": {
     "high": 658.52,
     "low": 188.22,
-    "distance_from_high_percent": -23.322,
-    "distance_from_low_percent": 168.2712
+    "distance_from_high_percent": -27.1396,
+    "distance_from_low_percent": 154.9145
   },
   "data_quality": {
     "history_days": 251,
@@ -57,8 +57,8 @@
   },
   "summary": {
     "daily_trend": "down",
-    "versus_sma50": "above",
-    "volume_signal": "low volume"
+    "versus_sma50": "below",
+    "volume_signal": "normal volume"
   },
   "source": "yfinance / Yahoo Finance",
   "calculation": "SMA uses daily Close with auto_adjust=False; 52-week range uses daily High/Low."

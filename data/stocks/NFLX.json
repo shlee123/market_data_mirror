@@ -3,38 +3,38 @@
   "name": "Netflix",
   "currency": "USD",
   "exchange": "NMS",
-  "asof": "2026-12-21",
-  "previous_date": "2026-12-18",
+  "asof": "2026-12-22",
+  "previous_date": "2026-12-21",
   "price": {
-    "close": 63.07,
-    "previous_close": 61.53,
-    "change": 1.54,
-    "change_percent": 2.5028
+    "close": 63.2334,
+    "previous_close": 63.07,
+    "change": 0.1634,
+    "change_percent": 0.2591
   },
   "volume": {
-    "current": 45936500,
-    "previous": 89346800,
-    "change_percent": -48.5863,
-    "average_20d": 42440700.0,
-    "vs_average_20d_percent": 8.2369
+    "current": 32200021,
+    "previous": 46011100,
+    "change_percent": -30.0168,
+    "average_20d": 41517766.05,
+    "vs_average_20d_percent": -22.4428
   },
   "moving_average": {
-    "sma20": 60.0395,
-    "sma50": 62.7548,
-    "sma100": 69.0405,
-    "sma200": 77.4523
+    "sma20": 60.2962,
+    "sma50": 62.6073,
+    "sma100": 68.9557,
+    "sma200": 77.2769
   },
   "distance_to_moving_average_percent": {
-    "sma20": 5.0475,
-    "sma50": 0.5023,
-    "sma100": -8.6478,
-    "sma200": -18.5692
+    "sma20": 4.8713,
+    "sma50": 1.0,
+    "sma100": -8.2985,
+    "sma200": -18.173
   },
   "range_52week": {
     "high": 108.95,
     "low": 56.56,
-    "distance_from_high_percent": -42.1111,
-    "distance_from_low_percent": 11.5099
+    "distance_from_high_percent": -41.9611,
+    "distance_from_low_percent": 11.7988
   },
   "data_quality": {
     "history_days": 251,
@@ -58,7 +58,7 @@
   "summary": {
     "daily_trend": "up",
     "versus_sma50": "above",
-    "volume_signal": "normal volume"
+    "volume_signal": "low volume"
   },
   "source": "yfinance / Yahoo Finance",
   "calculation": "SMA uses daily Close with auto_adjust=False; 52-week range uses daily High/Low."

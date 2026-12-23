@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T13:07:45.469940Z",
+  "generated_at": "2026-12-23T02:39:24.216229Z",
   "market": "US",
   "indices": {
     "sp500": {
@@ -7,38 +7,38 @@
       "name": "S&P 500",
       "currency": "USD",
       "exchange": "SNP",
-      "asof": "2026-12-21",
-      "previous_date": "2026-12-18",
+      "asof": "2026-12-22",
+      "previous_date": "2026-12-21",
       "price": {
-        "close": 7349.1602,
-        "previous_close": 7301.3301,
-        "change": 47.8301,
-        "change_percent": 0.6551
+        "close": 7318.0698,
+        "previous_close": 7349.1602,
+        "change": -31.0903,
+        "change_percent": -0.423
       },
       "volume": {
-        "current": 5255780000,
-        "previous": 8882850000,
-        "change_percent": -40.8323,
-        "average_20d": 5609154000.0,
-        "vs_average_20d_percent": -6.3
+        "current": 2678926000,
+        "previous": 5255780000,
+        "change_percent": -49.029,
+        "average_20d": 5462673800.0,
+        "vs_average_20d_percent": -50.9594
       },
       "moving_average": {
-        "sma20": 7216.0705,
-        "sma50": 7429.775,
-        "sma100": 7563.3468,
-        "sma200": 7382.4602
+        "sma20": 7220.1155,
+        "sma50": 7419.9916,
+        "sma100": 7561.6303,
+        "sma200": 7385.0706
       },
       "distance_to_moving_average_percent": {
-        "sma20": 1.8444,
-        "sma50": -1.085,
-        "sma100": -2.8319,
-        "sma200": -0.4511
+        "sma20": 1.3567,
+        "sma50": -1.3736,
+        "sma100": -3.221,
+        "sma200": -0.9072
       },
       "range_52week": {
         "high": 7844.52,
         "low": 6316.9102,
-        "distance_from_high_percent": -6.3147,
-        "distance_from_low_percent": 16.3411
+        "distance_from_high_percent": -6.7111,
+        "distance_from_low_percent": 15.8489
       },
       "data_quality": {
         "history_days": 251,
@@ -60,9 +60,9 @@
         ]
       },
       "summary": {
-        "daily_trend": "up",
+        "daily_trend": "down",
         "versus_sma50": "below",
-        "volume_signal": "normal volume"
+        "volume_signal": "low volume"
       },
       "source": "yfinance / Yahoo Finance",
       "calculation": "SMA uses daily Close with auto_adjust=False; 52-week range uses daily High/Low."
@@ -72,38 +72,38 @@
       "name": "Nasdaq Composite",
       "currency": "USD",
       "exchange": "NIM",
-      "asof": "2026-12-21",
-      "previous_date": "2026-12-18",
+      "asof": "2026-12-22",
+      "previous_date": "2026-12-21",
       "price": {
-        "close": 25017.2793,
-        "previous_close": 24888.1797,
-        "change": 129.0996,
-        "change_percent": 0.5187
+        "close": 24745.9805,
+        "previous_close": 25017.2793,
+        "change": -271.2988,
+        "change_percent": -1.0844
       },
       "volume": {
-        "current": 9063950000,
-        "previous": 13357710000,
-        "change_percent": -32.1444,
-        "average_20d": 9726793500.0,
-        "vs_average_20d_percent": -6.8146
+        "current": 7031039000,
+        "previous": 9063950000,
+        "change_percent": -22.4285,
+        "average_20d": 9511043450.0,
+        "vs_average_20d_percent": -26.075
       },
       "moving_average": {
-        "sma20": 24074.681,
-        "sma50": 24981.0226,
-        "sma100": 25772.001,
-        "sma200": 25285.5187
+        "sma20": 24107.502,
+        "sma50": 24931.0242,
+        "sma100": 25765.7223,
+        "sma200": 25295.7688
       },
       "distance_to_moving_average_percent": {
-        "sma20": 3.9153,
-        "sma50": 0.1451,
-        "sma100": -2.9285,
-        "sma200": -1.0608
+        "sma20": 2.6485,
+        "sma50": -0.7422,
+        "sma100": -3.9577,
+        "sma200": -2.1734
       },
       "range_52week": {
         "high": 27722.75,
         "low": 20690.25,
-        "distance_from_high_percent": -9.759,
-        "distance_from_low_percent": 20.9134
+        "distance_from_high_percent": -10.7376,
+        "distance_from_low_percent": 19.6021
       },
       "data_quality": {
         "history_days": 251,
@@ -125,9 +125,9 @@
         ]
       },
       "summary": {
-        "daily_trend": "up",
-        "versus_sma50": "above",
-        "volume_signal": "normal volume"
+        "daily_trend": "down",
+        "versus_sma50": "below",
+        "volume_signal": "low volume"
       },
       "source": "yfinance / Yahoo Finance",
       "calculation": "SMA uses daily Close with auto_adjust=False; 52-week range uses daily High/Low."
@@ -137,38 +137,38 @@
       "name": "Dow Jones Industrial Average",
       "currency": "USD",
       "exchange": "DJI",
-      "asof": "2026-12-21",
-      "previous_date": "2026-12-18",
+      "asof": "2026-12-22",
+      "previous_date": "2026-12-21",
       "price": {
-        "close": 49799.8281,
-        "previous_close": 49574.6289,
-        "change": 225.1992,
-        "change_percent": 0.4543
+        "close": 49781.2305,
+        "previous_close": 49799.8281,
+        "change": -18.5977,
+        "change_percent": -0.0373
       },
       "volume": {
-        "current": 579090000,
-        "previous": 1240570000,
-        "change_percent": -53.3207,
-        "average_20d": 685279000.0,
-        "vs_average_20d_percent": -15.4957
+        "current": 493496960,
+        "previous": 579090000,
+        "change_percent": -14.7806,
+        "average_20d": 649949848.0,
+        "vs_average_20d_percent": -24.0715
       },
       "moving_average": {
-        "sma20": 49901.0359,
-        "sma50": 51051.3948,
-        "sma100": 51842.4648,
-        "sma200": 50840.1598
+        "sma20": 49910.332,
+        "sma50": 51010.0084,
+        "sma100": 51815.4268,
+        "sma200": 50850.362
       },
       "distance_to_moving_average_percent": {
-        "sma20": -0.2028,
-        "sma50": -2.4516,
-        "sma100": -3.9401,
-        "sma200": -2.0463
+        "sma20": -0.2587,
+        "sma50": -2.4089,
+        "sma100": -3.9259,
+        "sma200": -2.1025
       },
       "range_52week": {
         "high": 54744.3281,
         "low": 45057.2812,
-        "distance_from_high_percent": -9.032,
-        "distance_from_low_percent": 10.5256
+        "distance_from_high_percent": -9.066,
+        "distance_from_low_percent": 10.4843
       },
       "data_quality": {
         "history_days": 251,
@@ -190,9 +190,9 @@
         ]
       },
       "summary": {
-        "daily_trend": "up",
+        "daily_trend": "down",
         "versus_sma50": "below",
-        "volume_signal": "normal volume"
+        "volume_signal": "low volume"
       },
       "source": "yfinance / Yahoo Finance",
       "calculation": "SMA uses daily Close with auto_adjust=False; 52-week range uses daily High/Low."
@@ -204,38 +204,38 @@
       "name": "Arm Holdings",
       "currency": "USD",
       "exchange": "NMS",
-      "asof": "2026-12-21",
-      "previous_date": "2026-12-18",
+      "asof": "2026-12-22",
+      "previous_date": "2026-12-21",
       "price": {
-        "close": 197.2,
-        "previous_close": 195.25,
-        "change": 1.95,
-        "change_percent": 0.9987
+        "close": 188.53,
+        "previous_close": 197.2,
+        "change": -8.67,
+        "change_percent": -4.3966
       },
       "volume": {
-        "current": 4446500,
-        "previous": 7158100,
-        "change_percent": -37.8816,
-        "average_20d": 6065575.0,
-        "vs_average_20d_percent": -26.6929
+        "current": 5444515,
+        "previous": 4446500,
+        "change_percent": 22.445,
+        "average_20d": 5934205.75,
+        "vs_average_20d_percent": -8.252
       },
       "moving_average": {
-        "sma20": 168.93,
-        "sma50": 191.62,
-        "sma100": 230.7421,
-        "sma200": 238.906
+        "sma20": 169.523,
+        "sma50": 190.2858,
+        "sma100": 230.2305,
+        "sma200": 239.2605
       },
       "distance_to_moving_average_percent": {
-        "sma20": 16.7347,
-        "sma50": 2.912,
-        "sma100": -14.5366,
-        "sma200": -17.4571
+        "sma20": 11.212,
+        "sma50": -0.9227,
+        "sma100": -18.1125,
+        "sma200": -21.203
       },
       "range_52week": {
         "high": 452.7,
         "low": 100.02,
-        "distance_from_high_percent": -56.4391,
-        "distance_from_low_percent": 97.1606
+        "distance_from_high_percent": -58.3543,
+        "distance_from_low_percent": 88.4923
       },
       "data_quality": {
         "history_days": 251,
@@ -257,9 +257,9 @@
         ]
       },
       "summary": {
-        "daily_trend": "up",
-        "versus_sma50": "above",
-        "volume_signal": "low volume"
+        "daily_trend": "down",
+        "versus_sma50": "below",
+        "volume_signal": "normal volume"
       },
       "source": "yfinance / Yahoo Finance",
       "calculation": "SMA uses daily Close with auto_adjust=False; 52-week range uses daily High/Low."
@@ -269,38 +269,38 @@
       "name": "SanDisk",
       "currency": "USD",
       "exchange": "NMS",
-      "asof": "2026-12-21",
-      "previous_date": "2026-12-18",
+      "asof": "2026-12-22",
+      "previous_date": "2026-12-21",
       "price": {
-        "close": 91.85,
-        "previous_close": 92.32,
-        "change": -0.47,
-        "change_percent": -0.5091
+        "close": 87.13,
+        "previous_close": 91.85,
+        "change": -4.72,
+        "change_percent": -5.1388
       },
       "volume": {
-        "current": 95852600,
-        "previous": 136893600,
-        "change_percent": -29.9802,
-        "average_20d": 115616365.0,
-        "vs_average_20d_percent": -17.0943
+        "current": 83119602,
+        "previous": 96314800,
+        "change_percent": -13.7001,
+        "average_20d": 114093825.1,
+        "vs_average_20d_percent": -27.148
       },
       "moving_average": {
-        "sma20": 89.4015,
-        "sma50": 119.0749,
-        "sma100": 158.4437,
-        "sma200": 162.0766
+        "sma20": 89.3725,
+        "sma50": 117.0992,
+        "sma100": 157.7965,
+        "sma200": 162.1443
       },
       "distance_to_moving_average_percent": {
-        "sma20": 2.7388,
-        "sma50": -22.8637,
-        "sma100": -42.0299,
-        "sma200": -43.3293
+        "sma20": -2.5092,
+        "sma50": -25.593,
+        "sma100": -44.7833,
+        "sma200": -46.2639
       },
       "range_52week": {
         "high": 294.2987,
-        "low": 28.325,
-        "distance_from_high_percent": -68.7902,
-        "distance_from_low_percent": 224.2718
+        "low": 29.25,
+        "distance_from_high_percent": -70.394,
+        "distance_from_low_percent": 197.8803
       },
       "data_quality": {
         "history_days": 251,
@@ -324,7 +324,7 @@
       "summary": {
         "daily_trend": "down",
         "versus_sma50": "below",
-        "volume_signal": "normal volume"
+        "volume_signal": "low volume"
       },
       "source": "yfinance / Yahoo Finance",
       "calculation": "SMA uses daily Close with auto_adjust=False; 52-week range uses daily High/Low."
@@ -334,38 +334,38 @@
       "name": "Marvell Technology",
       "currency": "USD",
       "exchange": "NMS",
-      "asof": "2026-12-21",
-      "previous_date": "2026-12-18",
+      "asof": "2026-12-22",
+      "previous_date": "2026-12-21",
       "price": {
-        "close": 174.9,
-        "previous_close": 175.2,
-        "change": -0.3,
-        "change_percent": -0.1712
+        "close": 162.3313,
+        "previous_close": 174.9,
+        "change": -12.5687,
+        "change_percent": -7.1862
       },
       "volume": {
-        "current": 16113600,
-        "previous": 35781200,
-        "change_percent": -54.9663,
-        "average_20d": 28233640.0,
-        "vs_average_20d_percent": -42.9277
+        "current": 25280739,
+        "previous": 16246200,
+        "change_percent": 55.6102,
+        "average_20d": 27659791.95,
+        "vs_average_20d_percent": -8.6011
       },
       "moving_average": {
-        "sma20": 151.884,
-        "sma50": 177.6386,
-        "sma100": 207.0658,
-        "sma200": 195.7847
+        "sma20": 152.7636,
+        "sma50": 175.568,
+        "sma100": 206.8135,
+        "sma200": 196.1331
       },
       "distance_to_moving_average_percent": {
-        "sma20": 15.1537,
-        "sma50": -1.5417,
-        "sma100": -15.5341,
-        "sma200": -10.6672
+        "sma20": 6.2631,
+        "sma50": -7.5394,
+        "sma100": -21.5084,
+        "sma200": -17.2341
       },
       "range_52week": {
         "high": 329.88,
         "low": 70.69,
-        "distance_from_high_percent": -46.9807,
-        "distance_from_low_percent": 147.4183
+        "distance_from_high_percent": -50.7908,
+        "distance_from_low_percent": 129.6383
       },
       "data_quality": {
         "history_days": 251,
@@ -389,7 +389,7 @@
       "summary": {
         "daily_trend": "down",
         "versus_sma50": "below",
-        "volume_signal": "low volume"
+        "volume_signal": "normal volume"
       },
       "source": "yfinance / Yahoo Finance",
       "calculation": "SMA uses daily Close with auto_adjust=False; 52-week range uses daily High/Low."
@@ -399,38 +399,38 @@
       "name": "Micron Technology",
       "currency": "USD",
       "exchange": "NMS",
-      "asof": "2026-12-21",
-      "previous_date": "2026-12-18",
+      "asof": "2026-12-22",
+      "previous_date": "2026-12-21",
       "price": {
-        "close": 800.0,
-        "previous_close": 806.37,
-        "change": -6.37,
-        "change_percent": -0.79
+        "close": 781.33,
+        "previous_close": 800.0,
+        "change": -18.67,
+        "change_percent": -2.3337
       },
       "volume": {
-        "current": 28538800,
-        "previous": 70158600,
-        "change_percent": -59.3224,
-        "average_20d": 41403120.0,
-        "vs_average_20d_percent": -31.0709
+        "current": 28900572,
+        "previous": 29984200,
+        "change_percent": -3.614,
+        "average_20d": 40421723.6,
+        "vs_average_20d_percent": -28.5024
       },
       "moving_average": {
-        "sma20": 725.7585,
-        "sma50": 787.2654,
-        "sma100": 881.7258,
-        "sma200": 804.5684
+        "sma20": 729.44,
+        "sma50": 783.1112,
+        "sma100": 881.3088,
+        "sma200": 806.5284
       },
       "distance_to_moving_average_percent": {
-        "sma20": 10.2295,
-        "sma50": 1.6176,
-        "sma100": -9.2688,
-        "sma200": -0.5678
+        "sma20": 7.1137,
+        "sma50": -0.2275,
+        "sma100": -11.3444,
+        "sma200": -3.1243
       },
       "range_52week": {
         "high": 1255.0,
-        "low": 268.29,
-        "distance_from_high_percent": -36.255,
-        "distance_from_low_percent": 198.1848
+        "low": 272.32,
+        "distance_from_high_percent": -37.7426,
+        "distance_from_low_percent": 186.9161
       },
       "data_quality": {
         "history_days": 251,
@@ -453,7 +453,7 @@
       },
       "summary": {
         "daily_trend": "down",
-        "versus_sma50": "above",
+        "versus_sma50": "below",
         "volume_signal": "low volume"
       },
       "source": "yfinance / Yahoo Finance",
@@ -464,38 +464,38 @@
       "name": "NVIDIA",
       "currency": "USD",
       "exchange": "NMS",
-      "asof": "2026-12-21",
-      "previous_date": "2026-12-18",
+      "asof": "2026-12-22",
+      "previous_date": "2026-12-21",
       "price": {
-        "close": 141.44,
-        "previous_close": 141.22,
-        "change": 0.22,
-        "change_percent": 0.1558
+        "close": 135.8833,
+        "previous_close": 141.44,
+        "change": -5.5567,
+        "change_percent": -3.9287
       },
       "volume": {
-        "current": 235451500,
-        "previous": 380771500,
-        "change_percent": -38.1646,
-        "average_20d": 313567970.0,
-        "vs_average_20d_percent": -24.9121
+        "current": 203071043,
+        "previous": 239648200,
+        "change_percent": -15.2629,
+        "average_20d": 284801692.15,
+        "vs_average_20d_percent": -28.6974
       },
       "moving_average": {
-        "sma20": 140.187,
-        "sma50": 172.3816,
-        "sma100": 197.2295,
-        "sma200": 198.748
+        "sma20": 138.7287,
+        "sma50": 170.5729,
+        "sma100": 196.5808,
+        "sma200": 198.5141
       },
       "distance_to_moving_average_percent": {
-        "sma20": 0.8938,
-        "sma50": -17.9495,
-        "sma100": -28.2866,
-        "sma200": -28.8345
+        "sma20": -2.0511,
+        "sma50": -20.3371,
+        "sma100": -30.8766,
+        "sma200": -31.5498
       },
       "range_52week": {
         "high": 243.37,
         "low": 118.25,
-        "distance_from_high_percent": -41.8827,
-        "distance_from_low_percent": 19.611
+        "distance_from_high_percent": -44.166,
+        "distance_from_low_percent": 14.9119
       },
       "data_quality": {
         "history_days": 251,
@@ -517,7 +517,7 @@
         ]
       },
       "summary": {
-        "daily_trend": "up",
+        "daily_trend": "down",
         "versus_sma50": "below",
         "volume_signal": "low volume"
       },
@@ -529,41 +529,41 @@
       "name": "Broadcom",
       "currency": "USD",
       "exchange": "NMS",
-      "asof": "2026-12-21",
-      "previous_date": "2026-12-18",
+      "asof": "2026-12-22",
+      "previous_date": "2026-12-21",
       "price": {
-        "close": 399.79,
-        "previous_close": 391.05,
-        "change": 8.74,
-        "change_percent": 2.235
+        "close": 390.0171,
+        "previous_close": 399.79,
+        "change": -9.7729,
+        "change_percent": -2.4445
       },
       "volume": {
-        "current": 28925500,
-        "previous": 100368800,
-        "change_percent": -71.1808,
-        "average_20d": 36426825.0,
-        "vs_average_20d_percent": -20.5929
+        "current": 24454247,
+        "previous": 28989400,
+        "change_percent": -15.6442,
+        "average_20d": 35597487.35,
+        "vs_average_20d_percent": -31.3034
       },
       "moving_average": {
-        "sma20": 337.317,
-        "sma50": 335.54,
-        "sma100": 353.7043,
-        "sma200": 368.5898
+        "sma20": 341.1403,
+        "sma50": 336.2457,
+        "sma100": 353.7117,
+        "sma200": 368.8111
       },
       "distance_to_moving_average_percent": {
-        "sma20": 18.5206,
-        "sma50": 19.1482,
-        "sma100": 13.0294,
-        "sma200": 8.4648
+        "sma20": 14.3275,
+        "sma50": 15.9917,
+        "sma100": 10.2641,
+        "sma200": 5.7498
       },
       "range_52week": {
         "high": 495.0,
         "low": 278.0,
-        "distance_from_high_percent": -19.2343,
-        "distance_from_low_percent": 43.8094
+        "distance_from_high_percent": -21.2087,
+        "distance_from_low_percent": 40.2939
       },
       "data_quality": {
-        "history_days": 251,
+        "history_days": 252,
         "sma20_valid": true,
         "sma50_valid": true,
         "sma100_valid": true,
@@ -582,7 +582,7 @@
         ]
       },
       "summary": {
-        "daily_trend": "up",
+        "daily_trend": "down",
         "versus_sma50": "above",
         "volume_signal": "low volume"
       },
@@ -594,41 +594,41 @@
       "name": "Tema Space Innovators ETF",
       "currency": "USD",
       "exchange": "PCX",
-      "asof": "2026-12-21",
-      "previous_date": "2026-12-18",
+      "asof": "2026-12-22",
+      "previous_date": "2026-12-21",
       "price": {
-        "close": 21.33,
-        "previous_close": 21.17,
-        "change": 0.16,
-        "change_percent": 0.7558
+        "close": 20.7572,
+        "previous_close": 21.33,
+        "change": -0.5728,
+        "change_percent": -2.6854
       },
       "volume": {
-        "current": 1233000,
-        "previous": 3044800,
-        "change_percent": -59.5047,
-        "average_20d": 1641225.0,
-        "vs_average_20d_percent": -24.8732
+        "current": 1209979,
+        "previous": 1233000,
+        "change_percent": -1.8671,
+        "average_20d": 1580523.95,
+        "vs_average_20d_percent": -23.4444
       },
       "moving_average": {
-        "sma20": 19.6415,
-        "sma50": 20.1934,
-        "sma100": 22.223,
+        "sma20": 19.7559,
+        "sma50": 20.1403,
+        "sma100": 22.2144,
         "sma200": null
       },
       "distance_to_moving_average_percent": {
-        "sma20": 8.5966,
-        "sma50": 5.6286,
-        "sma100": -4.0184,
+        "sma20": 5.0684,
+        "sma50": 3.063,
+        "sma100": -6.5597,
         "sma200": null
       },
       "range_52week": {
         "high": 42.68,
         "low": 16.14,
-        "distance_from_high_percent": -50.0234,
-        "distance_from_low_percent": 32.1561
+        "distance_from_high_percent": -51.3655,
+        "distance_from_low_percent": 28.6072
       },
       "data_quality": {
-        "history_days": 184,
+        "history_days": 185,
         "sma20_valid": true,
         "sma50_valid": true,
         "sma100_valid": true,
@@ -647,7 +647,7 @@
         ]
       },
       "summary": {
-        "daily_trend": "up",
+        "daily_trend": "down",
         "versus_sma50": "above",
         "volume_signal": "low volume"
       },
@@ -659,38 +659,38 @@
       "name": "Amkor Technology",
       "currency": "USD",
       "exchange": "NMS",
-      "asof": "2026-12-21",
-      "previous_date": "2026-12-18",
+      "asof": "2026-12-22",
+      "previous_date": "2026-12-21",
       "price": {
-        "close": 32.41,
-        "previous_close": 33.15,
-        "change": -0.74,
-        "change_percent": -2.2323
+        "close": 30.22,
+        "previous_close": 32.41,
+        "change": -2.19,
+        "change_percent": -6.7572
       },
       "volume": {
-        "current": 3279400,
-        "previous": 5102400,
-        "change_percent": -35.7283,
-        "average_20d": 3279105.0,
-        "vs_average_20d_percent": 0.009
+        "current": 5041172,
+        "previous": 3279400,
+        "change_percent": 53.7224,
+        "average_20d": 3304248.6,
+        "vs_average_20d_percent": 52.5664
       },
       "moving_average": {
-        "sma20": 32.713,
-        "sma50": 36.1624,
-        "sma100": 43.9196,
-        "sma200": 54.642
+        "sma20": 32.4835,
+        "sma50": 35.8046,
+        "sma100": 43.7231,
+        "sma200": 54.577
       },
       "distance_to_moving_average_percent": {
-        "sma20": -0.9262,
-        "sma50": -10.3765,
-        "sma100": -26.2061,
-        "sma200": -40.6867
+        "sma20": -6.9682,
+        "sma50": -15.5974,
+        "sma100": -30.8832,
+        "sma200": -44.6287
       },
       "range_52week": {
         "high": 96.68,
         "low": 28.94,
-        "distance_from_high_percent": -66.477,
-        "distance_from_low_percent": 11.9903
+        "distance_from_high_percent": -68.7422,
+        "distance_from_low_percent": 4.4229
       },
       "data_quality": {
         "history_days": 251,
@@ -714,7 +714,7 @@
       "summary": {
         "daily_trend": "down",
         "versus_sma50": "below",
-        "volume_signal": "normal volume"
+        "volume_signal": "high volume"
       },
       "source": "yfinance / Yahoo Finance",
       "calculation": "SMA uses daily Close with auto_adjust=False; 52-week range uses daily High/Low."
@@ -724,38 +724,38 @@
       "name": "Applied Optoelectronics",
       "currency": "USD",
       "exchange": "NGM",
-      "asof": "2026-12-21",
-      "previous_date": "2026-12-18",
+      "asof": "2026-12-22",
+      "previous_date": "2026-12-21",
       "price": {
-        "close": 34.4,
-        "previous_close": 35.4,
-        "change": -1.0,
-        "change_percent": -2.8249
+        "close": 31.89,
+        "previous_close": 34.4,
+        "change": -2.51,
+        "change_percent": -7.2965
       },
       "volume": {
-        "current": 7136700,
-        "previous": 11372100,
-        "change_percent": -37.2438,
-        "average_20d": 10249065.0,
-        "vs_average_20d_percent": -30.3673
+        "current": 9977691,
+        "previous": 7180700,
+        "change_percent": 38.9515,
+        "average_20d": 10039589.55,
+        "vs_average_20d_percent": -0.6165
       },
       "moving_average": {
-        "sma20": 37.4503,
-        "sma50": 53.7103,
-        "sma100": 83.8003,
-        "sma200": 112.3597
+        "sma20": 37.1098,
+        "sma50": 52.3345,
+        "sma100": 83.176,
+        "sma200": 111.966
       },
       "distance_to_moving_average_percent": {
-        "sma20": -8.1449,
-        "sma50": -35.9527,
-        "sma100": -58.95,
-        "sma200": -69.384
+        "sma20": -14.0658,
+        "sma50": -39.0651,
+        "sma100": -61.6596,
+        "sma200": -71.5181
       },
       "range_52week": {
         "high": 233.67,
         "low": 30.06,
-        "distance_from_high_percent": -85.2784,
-        "distance_from_low_percent": 14.4378
+        "distance_from_high_percent": -86.3525,
+        "distance_from_low_percent": 6.0878
       },
       "data_quality": {
         "history_days": 251,
@@ -779,7 +779,7 @@
       "summary": {
         "daily_trend": "down",
         "versus_sma50": "below",
-        "volume_signal": "low volume"
+        "volume_signal": "normal volume"
       },
       "source": "yfinance / Yahoo Finance",
       "calculation": "SMA uses daily Close with auto_adjust=False; 52-week range uses daily High/Low."
@@ -789,38 +789,38 @@
       "name": "Coherent",
       "currency": "USD",
       "exchange": "NYQ",
-      "asof": "2026-12-21",
-      "previous_date": "2026-12-18",
+      "asof": "2026-12-22",
+      "previous_date": "2026-12-21",
       "price": {
-        "close": 284.54,
-        "previous_close": 293.34,
-        "change": -8.8,
-        "change_percent": -2.9999
+        "close": 250.49,
+        "previous_close": 284.54,
+        "change": -34.05,
+        "change_percent": -11.9667
       },
       "volume": {
-        "current": 5286600,
-        "previous": 8273600,
-        "change_percent": -36.1028,
-        "average_20d": 7753575.0,
-        "vs_average_20d_percent": -31.8173
+        "current": 12363872,
+        "previous": 5286600,
+        "change_percent": 133.8719,
+        "average_20d": 7790613.6,
+        "vs_average_20d_percent": 58.7022
       },
       "moving_average": {
-        "sma20": 247.414,
-        "sma50": 233.0992,
-        "sma100": 268.5976,
-        "sma200": 296.7567
+        "sma20": 249.148,
+        "sma50": 232.3486,
+        "sma100": 268.4736,
+        "sma200": 296.7475
       },
       "distance_to_moving_average_percent": {
-        "sma20": 15.0056,
-        "sma50": 22.0682,
-        "sma100": 5.9354,
-        "sma200": -4.1167
+        "sma20": 0.5386,
+        "sma50": 7.8078,
+        "sma100": -6.6985,
+        "sma200": -15.5882
       },
       "range_52week": {
         "high": 440.0,
         "low": 160.23,
-        "distance_from_high_percent": -35.3318,
-        "distance_from_low_percent": 77.5822
+        "distance_from_high_percent": -43.0705,
+        "distance_from_low_percent": 56.3315
       },
       "data_quality": {
         "history_days": 251,
@@ -844,7 +844,7 @@
       "summary": {
         "daily_trend": "down",
         "versus_sma50": "above",
-        "volume_signal": "low volume"
+        "volume_signal": "high volume"
       },
       "source": "yfinance / Yahoo Finance",
       "calculation": "SMA uses daily Close with auto_adjust=False; 52-week range uses daily High/Low."
@@ -854,38 +854,38 @@
       "name": "Advanced Micro Devices",
       "currency": "USD",
       "exchange": "NMS",
-      "asof": "2026-12-21",
-      "previous_date": "2026-12-18",
+      "asof": "2026-12-22",
+      "previous_date": "2026-12-21",
       "price": {
-        "close": 504.94,
-        "previous_close": 512.84,
-        "change": -7.9,
-        "change_percent": -1.5404
+        "close": 479.8,
+        "previous_close": 504.94,
+        "change": -25.14,
+        "change_percent": -4.9788
       },
       "volume": {
-        "current": 19914900,
-        "previous": 35086000,
-        "change_percent": -43.2398,
-        "average_20d": 29948250.0,
-        "vs_average_20d_percent": -33.5023
+        "current": 24680402,
+        "previous": 19962500,
+        "change_percent": 23.6338,
+        "average_20d": 28484620.1,
+        "vs_average_20d_percent": -13.3553
       },
       "moving_average": {
-        "sma20": 445.2515,
-        "sma50": 491.969,
-        "sma100": 510.445,
-        "sma200": 453.9099
+        "sma20": 446.5685,
+        "sma50": 489.6802,
+        "sma100": 510.4815,
+        "sma200": 455.2955
       },
       "distance_to_moving_average_percent": {
-        "sma20": 13.4056,
-        "sma50": 2.6365,
-        "sma100": -1.0785,
-        "sma200": 11.2423
+        "sma20": 7.4415,
+        "sma50": -2.0177,
+        "sma100": -6.0103,
+        "sma200": 5.3821
       },
       "range_52week": {
         "high": 658.52,
         "low": 188.22,
-        "distance_from_high_percent": -23.322,
-        "distance_from_low_percent": 168.2712
+        "distance_from_high_percent": -27.1396,
+        "distance_from_low_percent": 154.9145
       },
       "data_quality": {
         "history_days": 251,
@@ -908,8 +908,8 @@
       },
       "summary": {
         "daily_trend": "down",
-        "versus_sma50": "above",
-        "volume_signal": "low volume"
+        "versus_sma50": "below",
+        "volume_signal": "normal volume"
       },
       "source": "yfinance / Yahoo Finance",
       "calculation": "SMA uses daily Close with auto_adjust=False; 52-week range uses daily High/Low."
@@ -919,38 +919,38 @@
       "name": "Intel",
       "currency": "USD",
       "exchange": "NMS",
-      "asof": "2026-12-21",
-      "previous_date": "2026-12-18",
+      "asof": "2026-12-22",
+      "previous_date": "2026-12-21",
       "price": {
-        "close": 59.2,
-        "previous_close": 58.8,
-        "change": 0.4,
-        "change_percent": 0.6803
+        "close": 57.07,
+        "previous_close": 59.2,
+        "change": -2.13,
+        "change_percent": -3.598
       },
       "volume": {
-        "current": 76046800,
-        "previous": 153728800,
-        "change_percent": -50.5318,
-        "average_20d": 104025365.0,
-        "vs_average_20d_percent": -26.8959
+        "current": 86968741,
+        "previous": 76375700,
+        "change_percent": 13.8696,
+        "average_20d": 100127937.05,
+        "vs_average_20d_percent": -13.1424
       },
       "moving_average": {
-        "sma20": 57.0015,
-        "sma50": 67.4944,
-        "sma100": 85.2875,
-        "sma200": 88.6483
+        "sma20": 56.872,
+        "sma50": 66.6088,
+        "sma100": 84.9562,
+        "sma200": 88.7058
       },
       "distance_to_moving_average_percent": {
-        "sma20": 3.8569,
-        "sma50": -12.289,
-        "sma100": -30.5877,
-        "sma200": -33.2192
+        "sma20": 0.3482,
+        "sma50": -14.3206,
+        "sma100": -32.8242,
+        "sma200": -35.6637
       },
       "range_52week": {
         "high": 142.35,
         "low": 34.95,
-        "distance_from_high_percent": -58.4124,
-        "distance_from_low_percent": 69.3848
+        "distance_from_high_percent": -59.9087,
+        "distance_from_low_percent": 63.2904
       },
       "data_quality": {
         "history_days": 251,
@@ -972,9 +972,9 @@
         ]
       },
       "summary": {
-        "daily_trend": "up",
+        "daily_trend": "down",
         "versus_sma50": "below",
-        "volume_signal": "low volume"
+        "volume_signal": "normal volume"
       },
       "source": "yfinance / Yahoo Finance",
       "calculation": "SMA uses daily Close with auto_adjust=False; 52-week range uses daily High/Low."
@@ -984,38 +984,38 @@
       "name": "Netflix",
       "currency": "USD",
       "exchange": "NMS",
-      "asof": "2026-12-21",
-      "previous_date": "2026-12-18",
+      "asof": "2026-12-22",
+      "previous_date": "2026-12-21",
       "price": {
-        "close": 63.07,
-        "previous_close": 61.53,
-        "change": 1.54,
-        "change_percent": 2.5028
+        "close": 63.2334,
+        "previous_close": 63.07,
+        "change": 0.1634,
+        "change_percent": 0.2591
       },
       "volume": {
-        "current": 45936500,
-        "previous": 89346800,
-        "change_percent": -48.5863,
-        "average_20d": 42440700.0,
-        "vs_average_20d_percent": 8.2369
+        "current": 32200021,
+        "previous": 46011100,
+        "change_percent": -30.0168,
+        "average_20d": 41517766.05,
+        "vs_average_20d_percent": -22.4428
       },
       "moving_average": {
-        "sma20": 60.0395,
-        "sma50": 62.7548,
-        "sma100": 69.0405,
-        "sma200": 77.4523
+        "sma20": 60.2962,
+        "sma50": 62.6073,
+        "sma100": 68.9557,
+        "sma200": 77.2769
       },
       "distance_to_moving_average_percent": {
-        "sma20": 5.0475,
-        "sma50": 0.5023,
-        "sma100": -8.6478,
-        "sma200": -18.5692
+        "sma20": 4.8713,
+        "sma50": 1.0,
+        "sma100": -8.2985,
+        "sma200": -18.173
       },
       "range_52week": {
         "high": 108.95,
         "low": 56.56,
-        "distance_from_high_percent": -42.1111,
-        "distance_from_low_percent": 11.5099
+        "distance_from_high_percent": -41.9611,
+        "distance_from_low_percent": 11.7988
       },
       "data_quality": {
         "history_days": 251,
@@ -1039,7 +1039,7 @@
       "summary": {
         "daily_trend": "up",
         "versus_sma50": "above",
-        "volume_signal": "normal volume"
+        "volume_signal": "low volume"
       },
       "source": "yfinance / Yahoo Finance",
       "calculation": "SMA uses daily Close with auto_adjust=False; 52-week range uses daily High/Low."
