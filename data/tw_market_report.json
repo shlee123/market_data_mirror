@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-28T15:00:38.545702Z",
+  "generated_at": "2026-12-29T04:16:39.696091Z",
   "market": "Taiwan",
-  "market_date": "2026-12-28",
+  "market_date": "2026-12-29",
   "indices": {
     "taiex": {
       "symbol": "^TWII",
       "name": "加權指數",
       "currency": "TWD",
       "exchange": "TAI",
-      "asof": "2026-12-28",
-      "previous_date": "2026-12-24",
+      "asof": "2026-12-29",
+      "previous_date": "2026-12-28",
       "price": {
-        "close": 37870.3398,
-        "previous_close": 38040.0195,
-        "change": -169.6797,
-        "change_percent": -0.4461
+        "close": 38689.3516,
+        "previous_close": 37870.3398,
+        "change": 819.0117,
+        "change_percent": 2.1627
       },
       "volume": {
         "current": null,
@@ -25,25 +25,25 @@
         "note": "Index volume from Yahoo/yfinance is not used as Taiwan market turnover."
       },
       "moving_average": {
-        "sma20": 38859.0035,
-        "sma50": 41184.8984,
-        "sma100": 43868.4946,
-        "sma200": 42259.4971
+        "sma20": 38737.4936,
+        "sma50": 41019.288,
+        "sma100": 43821.5241,
+        "sma200": 42292.3918
       },
       "distance_to_moving_average_percent": {
-        "sma20": -2.5442,
-        "sma50": -8.048,
-        "sma100": -13.673,
-        "sma200": -10.3862
+        "sma20": -0.1243,
+        "sma50": -5.6801,
+        "sma100": -11.7115,
+        "sma200": -8.5194
       },
       "range_52week": {
         "high": 49968.9219,
         "low": 28553.6406,
-        "distance_from_high_percent": -24.2122,
-        "distance_from_low_percent": 32.6288
+        "distance_from_high_percent": -22.5732,
+        "distance_from_low_percent": 35.4971
       },
       "data_quality": {
-        "history_days": 241,
+        "history_days": 242,
         "sma20_valid": true,
         "sma50_valid": true,
         "sma100_valid": true,
@@ -62,7 +62,7 @@
         ]
       },
       "summary": {
-        "daily_trend": "down",
+        "daily_trend": "up",
         "versus_sma50": "below",
         "volume_signal": "not_applicable"
       },
@@ -77,41 +77,41 @@
       "name": "中鋼",
       "currency": "TWD",
       "exchange": "TAI",
-      "asof": "2026-12-28",
-      "previous_date": "2026-12-24",
+      "asof": "2026-12-29",
+      "previous_date": "2026-12-28",
       "price": {
-        "close": 17.15,
-        "previous_close": 17.35,
-        "change": -0.2,
-        "change_percent": -1.1527
+        "close": 17.3,
+        "previous_close": 17.15,
+        "change": 0.15,
+        "change_percent": 0.8746
       },
       "volume": {
-        "current": 12834873,
-        "previous": 10140297,
-        "change_percent": 26.5729,
-        "average_20d": 23827933.2,
-        "vs_average_20d_percent": -46.1352
+        "current": 6431652,
+        "previous": 12793597,
+        "change_percent": -49.7276,
+        "average_20d": 20834094.8,
+        "vs_average_20d_percent": -69.1292
       },
       "moving_average": {
-        "sma20": 17.41,
-        "sma50": 18.137,
-        "sma100": 18.588,
-        "sma200": 18.8165
+        "sma20": 17.3525,
+        "sma50": 18.092,
+        "sma100": 18.5725,
+        "sma200": 18.807
       },
       "distance_to_moving_average_percent": {
-        "sma20": -1.4934,
-        "sma50": -5.4419,
-        "sma100": -7.7362,
-        "sma200": -8.8566
+        "sma20": -0.3026,
+        "sma50": -4.3776,
+        "sma100": -6.8515,
+        "sma200": -8.013
       },
       "range_52week": {
         "high": 21.6,
         "low": 16.7,
-        "distance_from_high_percent": -20.6019,
-        "distance_from_low_percent": 2.6946
+        "distance_from_high_percent": -19.9074,
+        "distance_from_low_percent": 3.5928
       },
       "data_quality": {
-        "history_days": 242,
+        "history_days": 243,
         "sma20_valid": true,
         "sma50_valid": true,
         "sma100_valid": true,
@@ -129,12 +129,12 @@
           "No major data-quality anomaly detected."
         ],
         "stale_data": false,
-        "market_date": "2026-12-28",
-        "symbol_asof": "2026-12-28",
+        "market_date": "2026-12-29",
+        "symbol_asof": "2026-12-29",
         "corporate_action_active": false
       },
       "summary": {
-        "daily_trend": "down",
+        "daily_trend": "up",
         "versus_sma50": "below",
         "volume_signal": "low volume"
       },
@@ -167,41 +167,41 @@
       "name": "台積電",
       "currency": "TWD",
       "exchange": "TAI",
-      "asof": "2026-12-28",
-      "previous_date": "2026-12-24",
+      "asof": "2026-12-29",
+      "previous_date": "2026-12-28",
       "price": {
-        "close": 2120.0,
+        "close": 2135.0,
         "previous_close": 2120.0,
-        "change": 0.0,
-        "change_percent": 0.0
+        "change": 15.0,
+        "change_percent": 0.7075
       },
       "volume": {
-        "current": 18421774,
-        "previous": 13556200,
-        "change_percent": 35.8919,
-        "average_20d": 30089663.8,
-        "vs_average_20d_percent": -38.7771
+        "current": 10180497,
+        "previous": 17804007,
+        "change_percent": -42.8191,
+        "average_20d": 27690677.85,
+        "vs_average_20d_percent": -63.2349
       },
       "moving_average": {
-        "sma20": 2144.25,
-        "sma50": 2223.8,
-        "sma100": 2330.55,
-        "sma200": 2267.275
+        "sma20": 2137.0,
+        "sma50": 2218.1,
+        "sma100": 2328.7,
+        "sma200": 2268.7
       },
       "distance_to_moving_average_percent": {
-        "sma20": -1.1309,
-        "sma50": -4.6677,
-        "sma100": -9.0343,
-        "sma200": -6.4957
+        "sma20": -0.0936,
+        "sma50": -3.7464,
+        "sma100": -8.3179,
+        "sma200": -5.8932
       },
       "range_52week": {
         "high": 2590.0,
         "low": 1510.0,
-        "distance_from_high_percent": -18.1467,
-        "distance_from_low_percent": 40.3974
+        "distance_from_high_percent": -17.5676,
+        "distance_from_low_percent": 41.3907
       },
       "data_quality": {
-        "history_days": 242,
+        "history_days": 243,
         "sma20_valid": true,
         "sma50_valid": true,
         "sma100_valid": true,
@@ -219,12 +219,12 @@
           "No major data-quality anomaly detected."
         ],
         "stale_data": false,
-        "market_date": "2026-12-28",
-        "symbol_asof": "2026-12-28",
+        "market_date": "2026-12-29",
+        "symbol_asof": "2026-12-29",
         "corporate_action_active": false
       },
       "summary": {
-        "daily_trend": "flat",
+        "daily_trend": "up",
         "versus_sma50": "below",
         "volume_signal": "low volume"
       },
@@ -257,41 +257,41 @@
       "name": "旺宏",
       "currency": "TWD",
       "exchange": "TAI",
-      "asof": "2026-12-28",
-      "previous_date": "2026-12-24",
+      "asof": "2026-12-29",
+      "previous_date": "2026-12-28",
       "price": {
-        "close": 58.2,
-        "previous_close": 59.4,
-        "change": -1.2,
-        "change_percent": -2.0202
+        "close": 60.4,
+        "previous_close": 58.2,
+        "change": 2.2,
+        "change_percent": 3.7801
       },
       "volume": {
-        "current": 11464983,
-        "previous": 19422506,
-        "change_percent": -40.9706,
-        "average_20d": 31710431.55,
-        "vs_average_20d_percent": -63.8448
+        "current": 12748116,
+        "previous": 11405076,
+        "change_percent": 11.7758,
+        "average_20d": 30212415.75,
+        "vs_average_20d_percent": -57.805
       },
       "moving_average": {
-        "sma20": 64.575,
-        "sma50": 75.934,
-        "sma100": 98.862,
-        "sma200": 120.917
+        "sma20": 64.09,
+        "sma50": 75.002,
+        "sma100": 98.266,
+        "sma200": 120.7655
       },
       "distance_to_moving_average_percent": {
-        "sma20": -9.8722,
-        "sma50": -23.3545,
-        "sma100": -41.1301,
-        "sma200": -51.8678
+        "sma20": -5.7575,
+        "sma50": -19.4688,
+        "sma100": -38.5342,
+        "sma200": -49.9857
       },
       "range_52week": {
         "high": 192.0,
         "low": 38.0,
-        "distance_from_high_percent": -69.6875,
-        "distance_from_low_percent": 53.1579
+        "distance_from_high_percent": -68.5417,
+        "distance_from_low_percent": 58.9474
       },
       "data_quality": {
-        "history_days": 242,
+        "history_days": 243,
         "sma20_valid": true,
         "sma50_valid": true,
         "sma100_valid": true,
@@ -309,12 +309,12 @@
           "No major data-quality anomaly detected."
         ],
         "stale_data": false,
-        "market_date": "2026-12-28",
-        "symbol_asof": "2026-12-28",
+        "market_date": "2026-12-29",
+        "symbol_asof": "2026-12-29",
         "corporate_action_active": false
       },
       "summary": {
-        "daily_trend": "down",
+        "daily_trend": "up",
         "versus_sma50": "below",
         "volume_signal": "low volume"
       },
@@ -347,41 +347,41 @@
       "name": "京元電子",
       "currency": "TWD",
       "exchange": "TAI",
-      "asof": "2026-12-28",
-      "previous_date": "2026-12-24",
+      "asof": "2026-12-29",
+      "previous_date": "2026-12-28",
       "price": {
-        "close": 160.5,
-        "previous_close": 162.0,
-        "change": -1.5,
-        "change_percent": -0.9259
+        "close": 170.0,
+        "previous_close": 160.5,
+        "change": 9.5,
+        "change_percent": 5.919
       },
       "volume": {
-        "current": 11447545,
-        "previous": 15741569,
-        "change_percent": -27.2782,
-        "average_20d": 22952732.4,
-        "vs_average_20d_percent": -50.1256
+        "current": 9823545,
+        "previous": 11251180,
+        "change_percent": -12.6888,
+        "average_20d": 21868839.85,
+        "vs_average_20d_percent": -55.0797
       },
       "moving_average": {
-        "sma20": 175.85,
-        "sma50": 205.05,
-        "sma100": 237.12,
-        "sma200": 259.5907
+        "sma20": 174.625,
+        "sma50": 202.95,
+        "sma100": 236.365,
+        "sma200": 259.0455
       },
       "distance_to_moving_average_percent": {
-        "sma20": -8.729,
-        "sma50": -21.7264,
-        "sma100": -32.3128,
-        "sma200": -38.1719
+        "sma20": -2.6485,
+        "sma50": -16.2355,
+        "sma100": -28.0773,
+        "sma200": -34.3745
       },
       "range_52week": {
         "high": 350.0,
         "low": 137.0,
-        "distance_from_high_percent": -54.1429,
-        "distance_from_low_percent": 17.1533
+        "distance_from_high_percent": -51.4286,
+        "distance_from_low_percent": 24.0876
       },
       "data_quality": {
-        "history_days": 242,
+        "history_days": 243,
         "sma20_valid": true,
         "sma50_valid": true,
         "sma100_valid": true,
@@ -400,12 +400,12 @@
           "Official corporate action exists, but vendor price basis is ambiguous; technical metrics require manual verification."
         ],
         "stale_data": false,
-        "market_date": "2026-12-28",
-        "symbol_asof": "2026-12-28",
+        "market_date": "2026-12-29",
+        "symbol_asof": "2026-12-29",
         "corporate_action_active": false
       },
       "summary": {
-        "daily_trend": "down",
+        "daily_trend": "up",
         "versus_sma50": "below",
         "volume_signal": "low volume"
       },
@@ -446,41 +446,41 @@
       "name": "中工",
       "currency": "TWD",
       "exchange": "TAI",
-      "asof": "2026-12-28",
-      "previous_date": "2026-12-24",
+      "asof": "2026-12-29",
+      "previous_date": "2026-12-28",
       "price": {
-        "close": 9.15,
-        "previous_close": 9.19,
-        "change": -0.04,
-        "change_percent": -0.4353
+        "close": 9.23,
+        "previous_close": 9.15,
+        "change": 0.08,
+        "change_percent": 0.8743
       },
       "volume": {
-        "current": 1945051,
-        "previous": 2438597,
-        "change_percent": -20.2389,
-        "average_20d": 2837176.55,
-        "vs_average_20d_percent": -31.4441
+        "current": 1774487,
+        "previous": 1940099,
+        "change_percent": -8.5363,
+        "average_20d": 2824748.15,
+        "vs_average_20d_percent": -37.1807
       },
       "moving_average": {
-        "sma20": 9.4525,
-        "sma50": 10.2318,
-        "sma100": 11.0919,
-        "sma200": 11.9085
+        "sma20": 9.4285,
+        "sma50": 10.1764,
+        "sma100": 11.0642,
+        "sma200": 11.8802
       },
       "distance_to_moving_average_percent": {
-        "sma20": -3.2002,
-        "sma50": -10.5729,
-        "sma100": -17.5074,
-        "sma200": -23.1641
+        "sma20": -2.1053,
+        "sma50": -9.3,
+        "sma100": -16.5778,
+        "sma200": -22.3077
       },
       "range_52week": {
         "high": 17.7602,
         "low": 8.98,
-        "distance_from_high_percent": -48.4804,
-        "distance_from_low_percent": 1.8931
+        "distance_from_high_percent": -48.0299,
+        "distance_from_low_percent": 2.784
       },
       "data_quality": {
-        "history_days": 242,
+        "history_days": 243,
         "sma20_valid": true,
         "sma50_valid": true,
         "sma100_valid": true,
@@ -498,12 +498,12 @@
           "Official stock-dividend/cash-dividend event normalized to post-action comparable price basis."
         ],
         "stale_data": false,
-        "market_date": "2026-12-28",
-        "symbol_asof": "2026-12-28",
+        "market_date": "2026-12-29",
+        "symbol_asof": "2026-12-29",
         "corporate_action_active": false
       },
       "summary": {
-        "daily_trend": "down",
+        "daily_trend": "up",
         "versus_sma50": "below",
         "volume_signal": "low volume"
       },
@@ -550,41 +550,41 @@
       "name": "萬海",
       "currency": "TWD",
       "exchange": "TAI",
-      "asof": "2026-12-28",
-      "previous_date": "2026-12-24",
+      "asof": "2026-12-29",
+      "previous_date": "2026-12-28",
       "price": {
-        "close": 103.5,
-        "previous_close": 103.0,
-        "change": 0.5,
-        "change_percent": 0.4854
+        "close": 105.5,
+        "previous_close": 103.5,
+        "change": 2.0,
+        "change_percent": 1.9324
       },
       "volume": {
-        "current": 3075266,
-        "previous": 2940462,
-        "change_percent": 4.5844,
-        "average_20d": 17013281.05,
-        "vs_average_20d_percent": -81.9243
+        "current": 2610909,
+        "previous": 3052439,
+        "change_percent": -14.4648,
+        "average_20d": 15184806.65,
+        "vs_average_20d_percent": -82.8058
       },
       "moving_average": {
-        "sma20": 101.35,
-        "sma50": 106.874,
-        "sma100": 108.258,
-        "sma200": 93.8825
+        "sma20": 101.775,
+        "sma50": 106.534,
+        "sma100": 108.452,
+        "sma200": 94.014
       },
       "distance_to_moving_average_percent": {
-        "sma20": 2.1214,
-        "sma50": -3.157,
-        "sma100": -4.3951,
-        "sma200": 10.2442
+        "sma20": 3.66,
+        "sma50": -0.9706,
+        "sma100": -2.7219,
+        "sma200": 12.2173
       },
       "range_52week": {
         "high": 134.5,
         "low": 73.1,
-        "distance_from_high_percent": -23.0483,
-        "distance_from_low_percent": 41.5869
+        "distance_from_high_percent": -21.5613,
+        "distance_from_low_percent": 44.3228
       },
       "data_quality": {
-        "history_days": 242,
+        "history_days": 243,
         "sma20_valid": true,
         "sma50_valid": true,
         "sma100_valid": true,
@@ -602,8 +602,8 @@
           "No major data-quality anomaly detected."
         ],
         "stale_data": false,
-        "market_date": "2026-12-28",
-        "symbol_asof": "2026-12-28",
+        "market_date": "2026-12-29",
+        "symbol_asof": "2026-12-29",
         "corporate_action_active": false
       },
       "summary": {
@@ -640,41 +640,41 @@
       "name": "上詮",
       "currency": "TWD",
       "exchange": "TWO",
-      "asof": "2026-12-28",
-      "previous_date": "2026-12-24",
+      "asof": "2026-12-29",
+      "previous_date": "2026-12-28",
       "price": {
-        "close": 222.0,
-        "previous_close": 218.0,
-        "change": 4.0,
-        "change_percent": 1.8349
+        "close": 243.0,
+        "previous_close": 222.0,
+        "change": 21.0,
+        "change_percent": 9.4595
       },
       "volume": {
-        "current": 1718524,
-        "previous": 2573252,
-        "change_percent": -33.2159,
-        "average_20d": 2250567.6,
-        "vs_average_20d_percent": -23.6404
+        "current": 2523487,
+        "previous": 1689082,
+        "change_percent": 49.3999,
+        "average_20d": 2327912.35,
+        "vs_average_20d_percent": 8.4013
       },
       "moving_average": {
-        "sma20": 257.025,
-        "sma50": 341.96,
-        "sma100": 495.79,
-        "sma200": 601.675
+        "sma20": 254.85,
+        "sma50": 336.2,
+        "sma100": 492.59,
+        "sma200": 600.04
       },
       "distance_to_moving_average_percent": {
-        "sma20": -13.6271,
-        "sma50": -35.0801,
-        "sma100": -55.223,
-        "sma200": -63.103
+        "sma20": -4.6498,
+        "sma50": -27.7216,
+        "sma100": -50.6689,
+        "sma200": -59.5027
       },
       "range_52week": {
         "high": 1065.0,
         "low": 193.5,
-        "distance_from_high_percent": -79.1549,
-        "distance_from_low_percent": 14.7287
+        "distance_from_high_percent": -77.1831,
+        "distance_from_low_percent": 25.5814
       },
       "data_quality": {
-        "history_days": 242,
+        "history_days": 243,
         "sma20_valid": true,
         "sma50_valid": true,
         "sma100_valid": true,
@@ -692,14 +692,14 @@
           "No major data-quality anomaly detected."
         ],
         "stale_data": false,
-        "market_date": "2026-12-28",
-        "symbol_asof": "2026-12-28",
+        "market_date": "2026-12-29",
+        "symbol_asof": "2026-12-29",
         "corporate_action_active": false
       },
       "summary": {
         "daily_trend": "up",
         "versus_sma50": "below",
-        "volume_signal": "low volume"
+        "volume_signal": "normal volume"
       },
       "source": "yfinance / Yahoo Finance",
       "calculation": "SMA uses daily Close with auto_adjust=False; 52-week range uses daily High/Low.",
@@ -730,41 +730,41 @@
       "name": "瑞儀",
       "currency": "TWD",
       "exchange": "TAI",
-      "asof": "2026-12-28",
-      "previous_date": "2026-12-24",
+      "asof": "2026-12-29",
+      "previous_date": "2026-12-28",
       "price": {
-        "close": 78.7,
-        "previous_close": 77.2,
-        "change": 1.5,
-        "change_percent": 1.943
+        "close": 81.5,
+        "previous_close": 78.7,
+        "change": 2.8,
+        "change_percent": 3.5578
       },
       "volume": {
-        "current": 1943842,
-        "previous": 666263,
-        "change_percent": 191.753,
-        "average_20d": 1276045.85,
-        "vs_average_20d_percent": 52.3332
+        "current": 3125728,
+        "previous": 1924635,
+        "change_percent": 62.4063,
+        "average_20d": 1359824.75,
+        "vs_average_20d_percent": 129.8626
       },
       "moving_average": {
-        "sma20": 74.455,
-        "sma50": 79.26,
-        "sma100": 88.3693,
-        "sma200": 107.048
+        "sma20": 74.735,
+        "sma50": 79.054,
+        "sma100": 88.035,
+        "sma200": 106.7942
       },
       "distance_to_moving_average_percent": {
-        "sma20": 5.7014,
-        "sma50": -0.7065,
-        "sma100": -10.9419,
-        "sma200": -26.4816
+        "sma20": 9.052,
+        "sma50": 3.0941,
+        "sma100": -7.4232,
+        "sma200": -23.685
       },
       "range_52week": {
         "high": 182.6667,
         "low": 69.9,
-        "distance_from_high_percent": -56.9161,
-        "distance_from_low_percent": 12.5894
+        "distance_from_high_percent": -55.3832,
+        "distance_from_low_percent": 16.5951
       },
       "data_quality": {
-        "history_days": 241,
+        "history_days": 242,
         "sma20_valid": true,
         "sma50_valid": true,
         "sma100_valid": true,
@@ -782,13 +782,13 @@
           "No major data-quality anomaly detected."
         ],
         "stale_data": false,
-        "market_date": "2026-12-28",
-        "symbol_asof": "2026-12-28",
+        "market_date": "2026-12-29",
+        "symbol_asof": "2026-12-29",
         "corporate_action_active": true
       },
       "summary": {
         "daily_trend": "up",
-        "versus_sma50": "below",
+        "versus_sma50": "above",
         "volume_signal": "high volume"
       },
       "source": "yfinance / Yahoo Finance",
