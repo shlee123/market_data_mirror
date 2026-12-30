@@ -3,38 +3,38 @@
   "name": "Amkor Technology",
   "currency": "USD",
   "exchange": "NMS",
-  "asof": "2026-12-28",
-  "previous_date": "2026-12-24",
+  "asof": "2026-12-29",
+  "previous_date": "2026-12-28",
   "price": {
-    "close": 31.15,
-    "previous_close": 30.58,
-    "change": 0.57,
-    "change_percent": 1.864
+    "close": 30.24,
+    "previous_close": 31.15,
+    "change": -0.91,
+    "change_percent": -2.9213
   },
   "volume": {
-    "current": 2435100,
-    "previous": 1234000,
-    "change_percent": 97.3339,
-    "average_20d": 3162265.0,
-    "vs_average_20d_percent": -22.9951
+    "current": 2524900,
+    "previous": 2435100,
+    "change_percent": 3.6877,
+    "average_20d": 3083830.0,
+    "vs_average_20d_percent": -18.1245
   },
   "moving_average": {
-    "sma20": 32.199,
-    "sma50": 34.9244,
-    "sma100": 43.0421,
-    "sma200": 54.3937
+    "sma20": 31.931,
+    "sma50": 34.6928,
+    "sma100": 42.8029,
+    "sma200": 54.3299
   },
   "distance_to_moving_average_percent": {
-    "sma20": -3.2579,
-    "sma50": -10.8073,
-    "sma100": -27.629,
-    "sma200": -42.7323
+    "sma20": -5.2958,
+    "sma50": -12.8349,
+    "sma100": -29.3506,
+    "sma200": -44.34
   },
   "range_52week": {
     "high": 96.68,
     "low": 28.94,
-    "distance_from_high_percent": -67.7803,
-    "distance_from_low_percent": 7.6365
+    "distance_from_high_percent": -68.7216,
+    "distance_from_low_percent": 4.492
   },
   "data_quality": {
     "history_days": 251,
@@ -56,9 +56,9 @@
     ]
   },
   "summary": {
-    "daily_trend": "up",
+    "daily_trend": "down",
     "versus_sma50": "below",
-    "volume_signal": "low volume"
+    "volume_signal": "normal volume"
   },
   "source": "yfinance / Yahoo Finance",
   "calculation": "SMA uses daily Close with auto_adjust=False; 52-week range uses daily High/Low."
