@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T02:51:09.240044Z",
+  "generated_at": "2026-12-30T13:06:15.336508Z",
   "market": "US",
   "indices": {
     "sp500": {
@@ -16,11 +16,11 @@
         "change_percent": -0.3447
       },
       "volume": {
-        "current": 1845033000,
+        "current": 4014760000,
         "previous": 3919760000,
-        "change_percent": -52.9299,
-        "average_20d": 5147423650.0,
-        "vs_average_20d_percent": -64.1562
+        "change_percent": 2.4236,
+        "average_20d": 5255910000.0,
+        "vs_average_20d_percent": -23.6144
       },
       "moving_average": {
         "sma20": 7249.898,
@@ -75,23 +75,23 @@
       "asof": "2026-12-29",
       "previous_date": "2026-12-28",
       "price": {
-        "close": 24936.332,
+        "close": 24936.3301,
         "previous_close": 25090.6309,
-        "change": -154.2988,
+        "change": -154.3008,
         "change_percent": -0.615
       },
       "volume": {
-        "current": 6649702000,
+        "current": 7437440000,
         "previous": 7950300000,
-        "change_percent": -16.3591,
-        "average_20d": 9061204600.0,
-        "vs_average_20d_percent": -26.6135
+        "change_percent": -6.4508,
+        "average_20d": 9100591500.0,
+        "vs_average_20d_percent": -18.2752
       },
       "moving_average": {
-        "sma20": 24323.2531,
+        "sma20": 24323.253,
         "sma50": 24800.8795,
         "sma100": 25716.0463,
-        "sma200": 25347.8314
+        "sma200": 25347.8313
       },
       "distance_to_moving_average_percent": {
         "sma20": 2.5205,
@@ -127,7 +127,7 @@
       "summary": {
         "daily_trend": "down",
         "versus_sma50": "above",
-        "volume_signal": "low volume"
+        "volume_signal": "normal volume"
       },
       "source": "yfinance / Yahoo Finance",
       "calculation": "SMA uses daily Close with auto_adjust=False; 52-week range uses daily High/Low."
@@ -146,11 +146,11 @@
         "change_percent": -0.0515
       },
       "volume": {
-        "current": 328953370,
+        "current": 328950000,
         "previous": 345750000,
-        "change_percent": -4.858,
-        "average_20d": 584197168.5,
-        "vs_average_20d_percent": -43.6914
+        "change_percent": -4.859,
+        "average_20d": 584197000.0,
+        "vs_average_20d_percent": -43.6919
       },
       "moving_average": {
         "sma20": 49899.4896,
