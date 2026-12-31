@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T02:51:48.578258Z",
+  "generated_at": "2026-12-31T13:26:24.900935Z",
   "market": "US",
   "indices": {
     "sp500": {
@@ -16,11 +16,11 @@
         "change_percent": -0.838
       },
       "volume": {
-        "current": 1974604000,
+        "current": 4120980000,
         "previous": 4014760000,
-        "change_percent": -50.8164,
-        "average_20d": 5070919200.0,
-        "vs_average_20d_percent": -61.0602
+        "change_percent": 2.6457,
+        "average_20d": 5178238000.0,
+        "vs_average_20d_percent": -20.4173
       },
       "moving_average": {
         "sma20": 7246.26,
@@ -75,27 +75,27 @@
       "asof": "2026-12-30",
       "previous_date": "2026-12-29",
       "price": {
-        "close": 24729.8184,
+        "close": 24729.8203,
         "previous_close": 24936.3301,
-        "change": -206.5117,
-        "change_percent": -0.8282
+        "change": -206.5098,
+        "change_percent": -0.8281
       },
       "volume": {
-        "current": 7001674000,
+        "current": 7900280000,
         "previous": 7437440000,
-        "change_percent": -5.8591,
-        "average_20d": 8975497200.0,
-        "vs_average_20d_percent": -21.9912
+        "change_percent": 6.2231,
+        "average_20d": 9020427500.0,
+        "vs_average_20d_percent": -12.4179
       },
       "moving_average": {
-        "sma20": 24319.7414,
+        "sma20": 24319.7415,
         "sma50": 24766.858,
         "sma100": 25696.4383,
-        "sma200": 25359.6095
+        "sma200": 25359.6096
       },
       "distance_to_moving_average_percent": {
         "sma20": 1.6862,
-        "sma50": -0.1496,
+        "sma50": -0.1495,
         "sma100": -3.7617,
         "sma200": -2.4834
       },
@@ -127,7 +127,7 @@
       "summary": {
         "daily_trend": "down",
         "versus_sma50": "below",
-        "volume_signal": "low volume"
+        "volume_signal": "normal volume"
       },
       "source": "yfinance / Yahoo Finance",
       "calculation": "SMA uses daily Close with auto_adjust=False; 52-week range uses daily High/Low."
@@ -146,11 +146,11 @@
         "change_percent": -0.9779
       },
       "volume": {
-        "current": 366927464,
+        "current": 366920000,
         "previous": 328950000,
-        "change_percent": 11.5451,
-        "average_20d": 572223873.2,
-        "vs_average_20d_percent": -35.8769
+        "change_percent": 11.5428,
+        "average_20d": 572223500.0,
+        "vs_average_20d_percent": -35.8782
       },
       "moving_average": {
         "sma20": 49850.8488,
